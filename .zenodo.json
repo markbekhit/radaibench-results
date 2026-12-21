@@ -1,0 +1,88 @@
+{
+  "title": "RadAIBench: Independent Multi-Modality Radiology AI Benchmark (Public Aggregate Results & Technical Report)",
+  "upload_type": "dataset",
+  "description": "Public aggregate evaluation results, benchmark methodology, and technical report for RadAIBench (https://radaibench.org/), an independent multi-modality radiology AI benchmark led by a fellowship-trained musculoskeletal radiologist (FRANZCR). Covers seven 2D and 3D imaging tracks (musculoskeletal X-ray, chest X-ray, lumbar spine MRI, knee MRI, chest CT, abdominal CT, brain MRI) and two radiology speech-recognition tracks. Contains allowlisted aggregate summary tables and methodology documentation only under CC-BY-4.0; no source medical images, clinical reports, patient records, or private audio recordings are redistributed.",
+  "creators": [
+    {
+      "name": "Bekhit, Mark",
+      "affiliation": "Independent Musculoskeletal Radiologist (FRANZCR), Brisbane, Australia",
+      "orcid": "0000-0002-4505-6943"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "access_right": "open",
+  "version": "2026.12.21",
+  "publication_date": "2026-12-21",
+  "language": "eng",
+  "keywords": [
+    "radiology AI benchmark",
+    "medical vision-language models",
+    "clinical report generation",
+    "CT MRI X-ray evaluation",
+    "medical speech recognition",
+    "multimodal AI evaluation",
+    "diagnostic radiology"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://radaibench.org/",
+      "relation": "isSupplementTo",
+      "resource_type": "other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://radaibench.org/data/",
+      "relation": "isDocumentedBy",
+      "resource_type": "dataset",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/markbekhit/radaibench-results",
+      "relation": "isIdenticalTo",
+      "resource_type": "dataset",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.6084/m9.figshare.32021085.v1",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.10159290",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.57761/jgnb-5m88",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/Deepwise-AILab/ChestX-Det-Dataset",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://stanford.redivis.com/datasets/5r8z-achpw6q4f",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/ibrahimhamamci/CT-RATE",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/Forithmus/MR-RATE",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset",
+      "scheme": "url"
+    }
+  ]
+}
