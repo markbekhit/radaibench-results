@@ -1,0 +1,3423 @@
+{
+  "release_version": "2026.12.21",
+  "generated_at": "2026-12-20T22:38:52.159845+00:00",
+  "site": {
+    "site_name": "RadAIBench",
+    "tagline": "Independent multi-modality radiology AI benchmark",
+    "subtitle": "Leak-audited clinical evaluations of frontier and medical foundation models across X-ray, MRI, CT, and MSK dictation.",
+    "canonical_url": "https://radaibench.org",
+    "author": "Dr Mark Bekhit, MBChB, FRANZCR",
+    "author_bio": "Brisbane-based musculoskeletal radiologist evaluating radiology AI on public, de-identified datasets with deterministic integrity audits.",
+    "disclaimer": "Research benchmark on public, de-identified datasets only. Not a medical device, regulatory validation, or clinical decision tool.",
+    "publication_policy": "Published tracks report zero-shot and released open-weight model performance on locked public splits. Unpublished manuscript-trained models remain quarantined until peer-reviewed publication.",
+    "github_url": "https://github.com/markbekhit/radaibench-results",
+    "contact_email": "mark@radaibench.org"
+  },
+  "overall_imaging": {
+    "active_tracks": [
+      {
+        "id": "xray_msk_fracture",
+        "modality": "xray",
+        "name": "MSK X-ray Fracture",
+        "short_name": "MSK X-ray"
+      },
+      {
+        "id": "xray_chest_multi",
+        "modality": "xray",
+        "name": "Chest X-ray Multi-Pathology",
+        "short_name": "Chest X-ray"
+      },
+      {
+        "id": "ct_chest_rate",
+        "modality": "ct",
+        "name": "Chest CT Multi-Abnormality",
+        "short_name": "Chest CT"
+      },
+      {
+        "id": "ct_abdomen_merlin",
+        "modality": "ct",
+        "name": "Abdominal CT Multi-Pathology",
+        "short_name": "Abdo CT"
+      },
+      {
+        "id": "mri_lumbar_spider",
+        "modality": "mri",
+        "name": "Lumbar Spine MRI Degeneration",
+        "short_name": "Lumbar MRI"
+      },
+      {
+        "id": "mri_knee_skm_tea",
+        "modality": "mri",
+        "name": "Knee MRI Multi-Pathology",
+        "short_name": "Knee MRI"
+      }
+    ],
+    "rows": [
+      {
+        "model_name": "gpt-6.3-astra",
+        "display_name": "GPT-6.3 Astra (High)",
+        "family": "OpenAI",
+        "category": "frontier_cloud",
+        "overall_auc": 0.8673,
+        "avg_ece": 0.1515,
+        "tracks_completed": 6,
+        "xray_msk_fracture": 0.9342,
+        "xray_chest_multi": 0.8601,
+        "mri_lumbar_spider": 0.8774,
+        "mri_knee_skm_tea": 0.8129,
+        "ct_chest_rate": 0.8185,
+        "ct_abdomen_merlin": 0.9005
+      },
+      {
+        "model_name": "gpt-6.2-astra",
+        "display_name": "GPT-6.2 Astra (High)",
+        "family": "OpenAI",
+        "category": "frontier_cloud",
+        "overall_auc": 0.8516,
+        "avg_ece": 0.1583,
+        "tracks_completed": 6,
+        "xray_msk_fracture": 0.9518,
+        "xray_chest_multi": 0.8629,
+        "mri_lumbar_spider": 0.855,
+        "mri_knee_skm_tea": 0.7858,
+        "ct_chest_rate": 0.8241,
+        "ct_abdomen_merlin": 0.8298
+      },
+      {
+        "model_name": "gpt-6.2-sol",
+        "display_name": "GPT-6.2 Sol (High)",
+        "family": "OpenAI",
+        "category": "frontier_cloud",
+        "overall_auc": 0.8426,
+        "avg_ece": 0.1719,
+        "tracks_completed": 6,
+        "xray_msk_fracture": 0.9318,
+        "xray_chest_multi": 0.8418,
+        "mri_lumbar_spider": 0.8544,
+        "mri_knee_skm_tea": 0.7826,
+        "ct_chest_rate": 0.8212,
+        "ct_abdomen_merlin": 0.8238
+      },
+      {
+        "model_name": "claude-fable-5-2",
+        "display_name": "Claude Fable 5.2 (High)",
+        "family": "Anthropic",
+        "category": "frontier_cloud",
+        "overall_auc": 0.7949,
+        "avg_ece": 0.1794,
+        "tracks_completed": 6,
+        "xray_msk_fracture": 0.9402,
+        "xray_chest_multi": 0.75,
+        "mri_lumbar_spider": 0.7355,
+        "mri_knee_skm_tea": 0.6849,
+        "ct_chest_rate": 0.7698,
+        "ct_abdomen_merlin": 0.8891
+      },
+      {
+        "model_name": "gemini-4-neon",
+        "display_name": "Gemini 4 Neon (High)",
+        "family": "Google",
+        "category": "frontier_cloud",
+        "overall_auc": 0.7946,
+        "avg_ece": 0.1651,
+        "tracks_completed": 6,
+        "xray_msk_fracture": 0.9218,
+        "xray_chest_multi": 0.7792,
+        "mri_lumbar_spider": 0.7826,
+        "mri_knee_skm_tea": 0.6961,
+        "ct_chest_rate": 0.7958,
+        "ct_abdomen_merlin": 0.7923
+      },
+      {
+        "model_name": "claude-opus-5-5",
+        "display_name": "Claude Opus 5.5 (High)",
+        "family": "Anthropic",
+        "category": "frontier_cloud",
+        "overall_auc": 0.7811,
+        "avg_ece": 0.1849,
+        "tracks_completed": 6,
+        "xray_msk_fracture": 0.9492,
+        "xray_chest_multi": 0.7422,
+        "mri_lumbar_spider": 0.7444,
+        "mri_knee_skm_tea": 0.6674,
+        "ct_chest_rate": 0.7586,
+        "ct_abdomen_merlin": 0.8249
+      },
+      {
+        "model_name": "claude-sonnet-5-5",
+        "display_name": "Claude Sonnet 5.5 (High)",
+        "family": "Anthropic",
+        "category": "frontier_cloud",
+        "overall_auc": 0.7515,
+        "avg_ece": 0.19,
+        "tracks_completed": 6,
+        "xray_msk_fracture": 0.8998,
+        "xray_chest_multi": 0.7589,
+        "mri_lumbar_spider": 0.6245,
+        "mri_knee_skm_tea": 0.6637,
+        "ct_chest_rate": 0.7662,
+        "ct_abdomen_merlin": 0.7962
+      },
+      {
+        "model_name": "google/medgemma-2-26B-A4B-it",
+        "display_name": "MedGemma 2 26B MoE (Thinking)",
+        "family": "Google Health AI",
+        "category": "medical_open_weight",
+        "overall_auc": 0.6598,
+        "avg_ece": 0.2594,
+        "tracks_completed": 6,
+        "xray_msk_fracture": 0.7892,
+        "xray_chest_multi": 0.7133,
+        "mri_lumbar_spider": 0.6143,
+        "mri_knee_skm_tea": 0.6528,
+        "ct_chest_rate": 0.6195,
+        "ct_abdomen_merlin": 0.5696
+      }
+    ]
+  },
+  "overall_full_reports": {
+    "ct_scans": 70,
+    "ct_label": "CT Native 3D",
+    "brain_mri_scans": 70,
+    "total_scans": 140,
+    "judge_model": "claude-opus-5-5",
+    "rows": [
+      {
+        "model_id": "gpt-6.3-astra",
+        "display_name": "GPT-6.3 Astra (High)",
+        "cases_evaluated": 140,
+        "ct_cases": 70,
+        "ct_pct_without_major_error": 27.1,
+        "brain_mri_cases": 70,
+        "brain_mri_pct_without_major_error": 58.6,
+        "brain_mri_abnormal_pct_without_major_error": 50.0,
+        "reports_without_major_error": 60,
+        "pct_without_major_error": 42.9,
+        "pct_with_major_error": 57.1,
+        "mean_concordance_1_to_5": 3.54
+      },
+      {
+        "model_id": "claude-fable-5-2",
+        "display_name": "Claude Fable 5.2 (High)",
+        "cases_evaluated": 140,
+        "ct_cases": 70,
+        "ct_pct_without_major_error": 28.6,
+        "brain_mri_cases": 70,
+        "brain_mri_pct_without_major_error": 40.0,
+        "brain_mri_abnormal_pct_without_major_error": 34.0,
+        "reports_without_major_error": 48,
+        "pct_without_major_error": 34.3,
+        "pct_with_major_error": 65.7,
+        "mean_concordance_1_to_5": 3.1
+      },
+      {
+        "model_id": "gemini-4-neon",
+        "display_name": "Gemini 4 Neon (High)",
+        "cases_evaluated": 140,
+        "ct_cases": 70,
+        "ct_pct_without_major_error": 11.4,
+        "brain_mri_cases": 70,
+        "brain_mri_pct_without_major_error": 48.6,
+        "brain_mri_abnormal_pct_without_major_error": 36.0,
+        "reports_without_major_error": 42,
+        "pct_without_major_error": 30.0,
+        "pct_with_major_error": 70.0,
+        "mean_concordance_1_to_5": 2.98
+      }
+    ]
+  },
+  "full_report_ct_48slice": {
+    "cohort": {
+      "ct_abdomen_merlin": 40,
+      "ct_chest_rate": 30,
+      "total_scans": 70
+    },
+    "generated_at": "2026-12-12T11:16:07.993028+00:00",
+    "input_scope": "dense_48_slice_contact_sheets",
+    "judge_effort": "CLI default",
+    "judge_model": "claude-opus-5-5",
+    "models": [
+      {
+        "ct_abdomen_merlin": {
+          "cases_evaluated": 40,
+          "mean_concordance_1_to_5": 2.67,
+          "mean_false_findings": 0.9,
+          "mean_omissions_in_checklist": 0.3,
+          "mean_omissions_outside_checklist": 1.75,
+          "mean_wrong_loc_side_sev": 0.42,
+          "pct_with_major_error": 85.0,
+          "pct_without_major_error": 15.0
+        },
+        "ct_chest_rate": {
+          "cases_evaluated": 30,
+          "mean_concordance_1_to_5": 2.97,
+          "mean_false_findings": 0.8,
+          "mean_omissions_in_checklist": 0.77,
+          "mean_omissions_outside_checklist": 0.97,
+          "mean_wrong_loc_side_sev": 0.43,
+          "pct_with_major_error": 76.7,
+          "pct_without_major_error": 23.3
+        },
+        "display_name": "GPT-6.3 Astra (High)",
+        "effort": "high",
+        "input_scope": "dense_48_slice_contact_sheets",
+        "model_id": "gpt-6.3-astra",
+        "overall": {
+          "cases_evaluated": 70,
+          "mean_concordance_1_to_5": 2.8,
+          "mean_false_findings": 0.86,
+          "mean_omissions_in_checklist": 0.5,
+          "mean_omissions_outside_checklist": 1.41,
+          "mean_wrong_loc_side_sev": 0.43,
+          "pct_with_major_error": 81.4,
+          "pct_without_major_error": 18.6
+        },
+        "targeted_ct_aucs": {
+          "ct_abdomen_merlin": 0.9005,
+          "ct_chest_rate": 0.8185
+        },
+        "targeted_ct_mean_auc": 0.8595
+      },
+      {
+        "ct_abdomen_merlin": {
+          "cases_evaluated": 40,
+          "mean_concordance_1_to_5": 2.35,
+          "mean_false_findings": 2.38,
+          "mean_omissions_in_checklist": 0.4,
+          "mean_omissions_outside_checklist": 2.12,
+          "mean_wrong_loc_side_sev": 0.68,
+          "pct_with_major_error": 90.0,
+          "pct_without_major_error": 10.0
+        },
+        "ct_chest_rate": {
+          "cases_evaluated": 30,
+          "mean_concordance_1_to_5": 2.73,
+          "mean_false_findings": 1.67,
+          "mean_omissions_in_checklist": 0.8,
+          "mean_omissions_outside_checklist": 0.97,
+          "mean_wrong_loc_side_sev": 0.47,
+          "pct_with_major_error": 86.7,
+          "pct_without_major_error": 13.3
+        },
+        "display_name": "Claude Fable 5.2 (High)",
+        "effort": "high",
+        "input_scope": "dense_48_slice_contact_sheets",
+        "model_id": "claude-fable-5-2",
+        "overall": {
+          "cases_evaluated": 70,
+          "mean_concordance_1_to_5": 2.51,
+          "mean_false_findings": 2.07,
+          "mean_omissions_in_checklist": 0.57,
+          "mean_omissions_outside_checklist": 1.63,
+          "mean_wrong_loc_side_sev": 0.59,
+          "pct_with_major_error": 88.6,
+          "pct_without_major_error": 11.4
+        },
+        "targeted_ct_aucs": {
+          "ct_abdomen_merlin": 0.8891,
+          "ct_chest_rate": 0.7698
+        },
+        "targeted_ct_mean_auc": 0.8295
+      },
+      {
+        "ct_abdomen_merlin": {
+          "cases_evaluated": 40,
+          "mean_concordance_1_to_5": 2.55,
+          "mean_false_findings": 0.93,
+          "mean_omissions_in_checklist": 0.4,
+          "mean_omissions_outside_checklist": 1.73,
+          "mean_wrong_loc_side_sev": 0.42,
+          "pct_with_major_error": 92.5,
+          "pct_without_major_error": 7.5
+        },
+        "ct_chest_rate": {
+          "cases_evaluated": 30,
+          "mean_concordance_1_to_5": 2.9,
+          "mean_false_findings": 0.77,
+          "mean_omissions_in_checklist": 0.87,
+          "mean_omissions_outside_checklist": 0.97,
+          "mean_wrong_loc_side_sev": 0.5,
+          "pct_with_major_error": 86.7,
+          "pct_without_major_error": 13.3
+        },
+        "display_name": "GPT-6.2 Astra (High)",
+        "effort": "high",
+        "input_scope": "dense_48_slice_contact_sheets",
+        "model_id": "gpt-6.2-astra",
+        "overall": {
+          "cases_evaluated": 70,
+          "mean_concordance_1_to_5": 2.7,
+          "mean_false_findings": 0.86,
+          "mean_omissions_in_checklist": 0.6,
+          "mean_omissions_outside_checklist": 1.4,
+          "mean_wrong_loc_side_sev": 0.46,
+          "pct_with_major_error": 90.0,
+          "pct_without_major_error": 10.0
+        },
+        "targeted_ct_aucs": {
+          "ct_abdomen_merlin": 0.8298,
+          "ct_chest_rate": 0.8241
+        },
+        "targeted_ct_mean_auc": 0.827
+      },
+      {
+        "ct_abdomen_merlin": {
+          "cases_evaluated": 40,
+          "mean_concordance_1_to_5": 2.08,
+          "mean_false_findings": 1.8,
+          "mean_omissions_in_checklist": 0.42,
+          "mean_omissions_outside_checklist": 2.3,
+          "mean_wrong_loc_side_sev": 0.6,
+          "pct_with_major_error": 97.5,
+          "pct_without_major_error": 2.5
+        },
+        "ct_chest_rate": {
+          "cases_evaluated": 30,
+          "mean_concordance_1_to_5": 2.67,
+          "mean_false_findings": 1.27,
+          "mean_omissions_in_checklist": 0.83,
+          "mean_omissions_outside_checklist": 1.13,
+          "mean_wrong_loc_side_sev": 0.47,
+          "pct_with_major_error": 86.7,
+          "pct_without_major_error": 13.3
+        },
+        "display_name": "Gemini 4 Neon (High)",
+        "effort": "high",
+        "input_scope": "dense_48_slice_contact_sheets",
+        "model_id": "gemini-4-neon",
+        "overall": {
+          "cases_evaluated": 70,
+          "mean_concordance_1_to_5": 2.33,
+          "mean_false_findings": 1.57,
+          "mean_omissions_in_checklist": 0.6,
+          "mean_omissions_outside_checklist": 1.8,
+          "mean_wrong_loc_side_sev": 0.54,
+          "pct_with_major_error": 92.9,
+          "pct_without_major_error": 7.1
+        },
+        "targeted_ct_aucs": {
+          "ct_abdomen_merlin": 0.7923,
+          "ct_chest_rate": 0.7958
+        },
+        "targeted_ct_mean_auc": 0.794
+      },
+      {
+        "ct_abdomen_merlin": {
+          "cases_evaluated": 40,
+          "mean_concordance_1_to_5": 1.45,
+          "mean_false_findings": 1.4,
+          "mean_omissions_in_checklist": 0.65,
+          "mean_omissions_outside_checklist": 2.55,
+          "mean_wrong_loc_side_sev": 0.47,
+          "pct_with_major_error": 100.0,
+          "pct_without_major_error": 0.0
+        },
+        "ct_chest_rate": {
+          "cases_evaluated": 30,
+          "mean_concordance_1_to_5": 2.93,
+          "mean_false_findings": 0.63,
+          "mean_omissions_in_checklist": 0.63,
+          "mean_omissions_outside_checklist": 1.03,
+          "mean_wrong_loc_side_sev": 0.57,
+          "pct_with_major_error": 90.0,
+          "pct_without_major_error": 10.0
+        },
+        "display_name": "NV-Reason-CT (5B 3D)",
+        "input_scope": "native_3d_nifti_volume",
+        "model_id": "nv-reason-ct",
+        "overall": {
+          "cases_evaluated": 70,
+          "mean_concordance_1_to_5": 2.09,
+          "mean_false_findings": 1.07,
+          "mean_omissions_in_checklist": 0.64,
+          "mean_omissions_outside_checklist": 1.9,
+          "mean_wrong_loc_side_sev": 0.51,
+          "pct_with_major_error": 95.7,
+          "pct_without_major_error": 4.3
+        }
+      }
+    ],
+    "schema_version": "1.0"
+  },
+  "native_3d_ct_ablation": {
+    "cohort": {
+      "chest_checklist_scans": 30,
+      "ct_abdomen_merlin": 40,
+      "ct_chest_rate": 30,
+      "full_report_scans": 70
+    },
+    "generated_at": "2026-12-18T00:26:24.270592+00:00",
+    "judge_model": "claude-opus-5-5",
+    "models": [
+      {
+        "chest_checklist": {
+          "baseline_macro_roc_auc": 0.8185,
+          "cases_evaluated": 30,
+          "delta_macro_ci95": [
+            0.001,
+            0.127
+          ],
+          "delta_macro_roc_auc": 0.0637,
+          "findings": [
+            {
+              "baseline_auc": 0.97,
+              "baseline_tp": 9,
+              "key": "cardiomegaly",
+              "label": "Cardiomegaly",
+              "native_3d_auc": 0.98,
+              "native_3d_tp": 9,
+              "positives": 10
+            },
+            {
+              "baseline_auc": 0.9531,
+              "baseline_tp": 11,
+              "key": "pleural_effusion",
+              "label": "Pleural effusion",
+              "native_3d_auc": 0.9777,
+              "native_3d_tp": 12,
+              "positives": 14
+            },
+            {
+              "baseline_auc": 0.8421,
+              "baseline_tp": 6,
+              "key": "consolidation",
+              "label": "Consolidation",
+              "native_3d_auc": 0.9019,
+              "native_3d_tp": 8,
+              "positives": 11
+            },
+            {
+              "baseline_auc": 0.7919,
+              "baseline_tp": 3,
+              "key": "pericardial_effusion",
+              "label": "Pericardial effusion",
+              "native_3d_auc": 0.8727,
+              "native_3d_tp": 3,
+              "positives": 7
+            },
+            {
+              "baseline_auc": 0.7297,
+              "baseline_tp": 3,
+              "key": "pulmonary_nodule",
+              "label": "Pulmonary nodule",
+              "native_3d_auc": 0.8589,
+              "native_3d_tp": 9,
+              "positives": 11
+            },
+            {
+              "baseline_auc": 0.6242,
+              "baseline_tp": 0,
+              "key": "emphysema",
+              "label": "Emphysema",
+              "native_3d_auc": 0.7019,
+              "native_3d_tp": 1,
+              "positives": 7
+            }
+          ],
+          "native_3d_macro_roc_auc": 0.8822
+        },
+        "display_name": "GPT-6.3 Astra (High)",
+        "effort": "high",
+        "full_reports": {
+          "baseline_48slice": {
+            "abdomen_error_free_count": 6,
+            "cases_evaluated": 70,
+            "chest_error_free_count": 7,
+            "error_free_count": 13,
+            "mean_concordance_1_to_5": 2.8,
+            "mean_false_findings": 0.86,
+            "mean_omissions_in_checklist": 0.5,
+            "mean_omissions_outside_checklist": 1.41,
+            "mean_wrong_loc_side_sev": 0.43,
+            "median_seconds": 63.7,
+            "pct_with_major_error": 81.4,
+            "pct_without_major_error": 18.6
+          },
+          "native_3d": {
+            "abdomen_error_free_count": 10,
+            "cases_evaluated": 70,
+            "chest_emphysema_free_text_fp": 2,
+            "chest_emphysema_free_text_tp": 1,
+            "chest_emphysema_positives": 7,
+            "chest_error_free_count": 9,
+            "error_free_count": 19,
+            "mean_concordance_1_to_5": 3.43,
+            "mean_false_findings": 0.7,
+            "mean_omissions_in_checklist": 0.3,
+            "mean_omissions_outside_checklist": 0.76,
+            "mean_wrong_loc_side_sev": 0.29,
+            "median_seconds": 216.3,
+            "pct_with_major_error": 72.9,
+            "pct_without_major_error": 27.1
+          }
+        },
+        "input_scope": "native_16bit_3d_volume_pacs_tools",
+        "median_seconds_checklist": 143.8,
+        "median_seconds_full_report": 216.3,
+        "model_id": "gpt-6.3-astra"
+      },
+      {
+        "chest_checklist": {
+          "baseline_macro_roc_auc": 0.7698,
+          "cases_evaluated": 30,
+          "delta_macro_ci95": [
+            0.001,
+            0.144
+          ],
+          "delta_macro_roc_auc": 0.0709,
+          "findings": [
+            {
+              "baseline_auc": 0.94,
+              "baseline_tp": 9,
+              "key": "cardiomegaly",
+              "label": "Cardiomegaly",
+              "native_3d_auc": 0.975,
+              "native_3d_tp": 9,
+              "positives": 10
+            },
+            {
+              "baseline_auc": 0.9866,
+              "baseline_tp": 8,
+              "key": "pleural_effusion",
+              "label": "Pleural effusion",
+              "native_3d_auc": 0.9576,
+              "native_3d_tp": 9,
+              "positives": 14
+            },
+            {
+              "baseline_auc": 0.8445,
+              "baseline_tp": 8,
+              "key": "consolidation",
+              "label": "Consolidation",
+              "native_3d_auc": 0.9258,
+              "native_3d_tp": 7,
+              "positives": 11
+            },
+            {
+              "baseline_auc": 0.7143,
+              "baseline_tp": 2,
+              "key": "pericardial_effusion",
+              "label": "Pericardial effusion",
+              "native_3d_auc": 0.8137,
+              "native_3d_tp": 2,
+              "positives": 7
+            },
+            {
+              "baseline_auc": 0.5,
+              "baseline_tp": 1,
+              "key": "pulmonary_nodule",
+              "label": "Pulmonary nodule",
+              "native_3d_auc": 0.7943,
+              "native_3d_tp": 7,
+              "positives": 11
+            },
+            {
+              "baseline_auc": 0.6335,
+              "baseline_tp": 1,
+              "key": "emphysema",
+              "label": "Emphysema",
+              "native_3d_auc": 0.5776,
+              "native_3d_tp": 0,
+              "positives": 7
+            }
+          ],
+          "native_3d_macro_roc_auc": 0.8407
+        },
+        "display_name": "Claude Fable 5.2 (High)",
+        "effort": "high",
+        "full_reports": {
+          "baseline_48slice": {
+            "abdomen_error_free_count": 4,
+            "cases_evaluated": 70,
+            "chest_error_free_count": 4,
+            "error_free_count": 8,
+            "mean_concordance_1_to_5": 2.51,
+            "mean_false_findings": 2.07,
+            "mean_omissions_in_checklist": 0.57,
+            "mean_omissions_outside_checklist": 1.63,
+            "mean_wrong_loc_side_sev": 0.59,
+            "median_seconds": 67.1,
+            "pct_with_major_error": 88.6,
+            "pct_without_major_error": 11.4
+          },
+          "native_3d": {
+            "abdomen_error_free_count": 10,
+            "cases_evaluated": 70,
+            "chest_emphysema_free_text_fp": 1,
+            "chest_emphysema_free_text_tp": 1,
+            "chest_emphysema_positives": 7,
+            "chest_error_free_count": 10,
+            "error_free_count": 20,
+            "mean_concordance_1_to_5": 3.01,
+            "mean_false_findings": 1.33,
+            "mean_omissions_in_checklist": 0.47,
+            "mean_omissions_outside_checklist": 1.1,
+            "mean_wrong_loc_side_sev": 0.47,
+            "median_seconds": 97.3,
+            "pct_with_major_error": 71.4,
+            "pct_without_major_error": 28.6
+          }
+        },
+        "input_scope": "native_16bit_3d_volume_pacs_tools",
+        "median_seconds_checklist": 37.7,
+        "median_seconds_full_report": 97.3,
+        "model_id": "claude-fable-5-2"
+      },
+      {
+        "chest_checklist": {
+          "baseline_macro_roc_auc": 0.7958,
+          "cases_evaluated": 30,
+          "delta_macro_ci95": [
+            -0.063,
+            0.062
+          ],
+          "delta_macro_roc_auc": 0.0027,
+          "findings": [
+            {
+              "baseline_auc": 0.9575,
+              "baseline_tp": 9,
+              "key": "cardiomegaly",
+              "label": "Cardiomegaly",
+              "native_3d_auc": 0.975,
+              "native_3d_tp": 9,
+              "positives": 10
+            },
+            {
+              "baseline_auc": 0.9732,
+              "baseline_tp": 10,
+              "key": "pleural_effusion",
+              "label": "Pleural effusion",
+              "native_3d_auc": 0.9531,
+              "native_3d_tp": 9,
+              "positives": 14
+            },
+            {
+              "baseline_auc": 0.9091,
+              "baseline_tp": 10,
+              "key": "consolidation",
+              "label": "Consolidation",
+              "native_3d_auc": 0.8923,
+              "native_3d_tp": 8,
+              "positives": 11
+            },
+            {
+              "baseline_auc": 0.7019,
+              "baseline_tp": 2,
+              "key": "pericardial_effusion",
+              "label": "Pericardial effusion",
+              "native_3d_auc": 0.6801,
+              "native_3d_tp": 3,
+              "positives": 7
+            },
+            {
+              "baseline_auc": 0.7177,
+              "baseline_tp": 4,
+              "key": "pulmonary_nodule",
+              "label": "Pulmonary nodule",
+              "native_3d_auc": 0.6507,
+              "native_3d_tp": 5,
+              "positives": 11
+            },
+            {
+              "baseline_auc": 0.5155,
+              "baseline_tp": 0,
+              "key": "emphysema",
+              "label": "Emphysema",
+              "native_3d_auc": 0.6398,
+              "native_3d_tp": 0,
+              "positives": 7
+            }
+          ],
+          "native_3d_macro_roc_auc": 0.7985
+        },
+        "display_name": "Gemini 4 Neon (High)",
+        "effort": "high",
+        "full_reports": {
+          "baseline_48slice": {
+            "abdomen_error_free_count": 1,
+            "cases_evaluated": 70,
+            "chest_error_free_count": 4,
+            "error_free_count": 5,
+            "mean_concordance_1_to_5": 2.33,
+            "mean_false_findings": 1.57,
+            "mean_omissions_in_checklist": 0.6,
+            "mean_omissions_outside_checklist": 1.8,
+            "mean_wrong_loc_side_sev": 0.54,
+            "median_seconds": 166.8,
+            "pct_with_major_error": 92.9,
+            "pct_without_major_error": 7.1
+          },
+          "native_3d": {
+            "abdomen_error_free_count": 2,
+            "cases_evaluated": 70,
+            "chest_emphysema_free_text_fp": 4,
+            "chest_emphysema_free_text_tp": 1,
+            "chest_emphysema_positives": 7,
+            "chest_error_free_count": 6,
+            "error_free_count": 8,
+            "mean_concordance_1_to_5": 2.56,
+            "mean_false_findings": 1.07,
+            "mean_omissions_in_checklist": 0.53,
+            "mean_omissions_outside_checklist": 1.44,
+            "mean_wrong_loc_side_sev": 0.49,
+            "median_seconds": 619.8,
+            "pct_with_major_error": 88.6,
+            "pct_without_major_error": 11.4
+          }
+        },
+        "input_scope": "native_16bit_3d_volume_pacs_tools",
+        "median_seconds_checklist": 470.3,
+        "median_seconds_full_report": 619.8,
+        "model_id": "gemini-4-neon"
+      }
+    ],
+    "schema_version": "1.0"
+  },
+  "brain_mri_full_report": {
+    "cohort": {
+      "abnormal_scans": 50,
+      "normal_scans": 20,
+      "total_scans": 70
+    },
+    "dataset": "Forithmus/MR-RATE (official test split, unique patients, non-contrast)",
+    "generated_at": "2026-12-19T11:55:05.868244+00:00",
+    "input_scope": "dense_48_slice_contact_sheets",
+    "judge_model": "claude-opus-5-5",
+    "license": "CC-BY-NC-SA-4.0",
+    "models": [
+      {
+        "abnormal_subset": {
+          "cases_evaluated": 50,
+          "mean_concordance_1_to_5": 3.38,
+          "mean_false_findings": 0.78,
+          "mean_omissions_in_checklist": 0.56,
+          "mean_omissions_outside_checklist": 0.3,
+          "mean_wrong_loc_side_sev": 0.36,
+          "pct_with_any_omission": 56.0,
+          "pct_with_any_overcall": 60.0,
+          "pct_with_major_error": 50.0,
+          "pct_without_major_error": 50.0
+        },
+        "display_name": "GPT-6.3 Astra (High)",
+        "effort": "high",
+        "input_scope": "dense_48_slice_contact_sheets",
+        "model_id": "gpt-6.3-astra",
+        "normal_subset": {
+          "cases_evaluated": 20,
+          "mean_concordance_1_to_5": 4.3,
+          "mean_false_findings": 0.35,
+          "mean_omissions_in_checklist": 0.05,
+          "mean_omissions_outside_checklist": 0.05,
+          "mean_wrong_loc_side_sev": 0.05,
+          "pct_with_any_omission": 10.0,
+          "pct_with_any_overcall": 20.0,
+          "pct_with_major_error": 20.0,
+          "pct_without_major_error": 80.0
+        },
+        "overall": {
+          "cases_evaluated": 70,
+          "mean_concordance_1_to_5": 3.64,
+          "mean_false_findings": 0.66,
+          "mean_omissions_in_checklist": 0.41,
+          "mean_omissions_outside_checklist": 0.23,
+          "mean_wrong_loc_side_sev": 0.27,
+          "pct_with_any_omission": 42.9,
+          "pct_with_any_overcall": 48.6,
+          "pct_with_major_error": 41.4,
+          "pct_without_major_error": 58.6
+        }
+      },
+      {
+        "abnormal_subset": {
+          "cases_evaluated": 50,
+          "mean_concordance_1_to_5": 3.2,
+          "mean_false_findings": 1.1,
+          "mean_omissions_in_checklist": 0.64,
+          "mean_omissions_outside_checklist": 0.3,
+          "mean_wrong_loc_side_sev": 0.42,
+          "pct_with_any_omission": 60.0,
+          "pct_with_any_overcall": 72.0,
+          "pct_with_major_error": 64.0,
+          "pct_without_major_error": 36.0
+        },
+        "display_name": "Gemini 4 Neon (High)",
+        "effort": "high",
+        "input_scope": "dense_48_slice_contact_sheets",
+        "model_id": "gemini-4-neon",
+        "normal_subset": {
+          "cases_evaluated": 20,
+          "mean_concordance_1_to_5": 3.85,
+          "mean_false_findings": 0.8,
+          "mean_omissions_in_checklist": 0.05,
+          "mean_omissions_outside_checklist": 0.2,
+          "mean_wrong_loc_side_sev": 0.2,
+          "pct_with_any_omission": 25.0,
+          "pct_with_any_overcall": 55.0,
+          "pct_with_major_error": 20.0,
+          "pct_without_major_error": 80.0
+        },
+        "overall": {
+          "cases_evaluated": 70,
+          "mean_concordance_1_to_5": 3.39,
+          "mean_false_findings": 1.01,
+          "mean_omissions_in_checklist": 0.47,
+          "mean_omissions_outside_checklist": 0.27,
+          "mean_wrong_loc_side_sev": 0.36,
+          "pct_with_any_omission": 50.0,
+          "pct_with_any_overcall": 67.1,
+          "pct_with_major_error": 51.4,
+          "pct_without_major_error": 48.6
+        }
+      },
+      {
+        "abnormal_subset": {
+          "cases_evaluated": 50,
+          "mean_concordance_1_to_5": 3.1,
+          "mean_false_findings": 1.14,
+          "mean_omissions_in_checklist": 0.74,
+          "mean_omissions_outside_checklist": 0.36,
+          "mean_wrong_loc_side_sev": 0.66,
+          "pct_with_any_omission": 58.0,
+          "pct_with_any_overcall": 68.0,
+          "pct_with_major_error": 66.0,
+          "pct_without_major_error": 34.0
+        },
+        "display_name": "Claude Fable 5.2 (High)",
+        "effort": "high",
+        "input_scope": "dense_48_slice_contact_sheets",
+        "model_id": "claude-fable-5-2",
+        "normal_subset": {
+          "cases_evaluated": 20,
+          "mean_concordance_1_to_5": 3.4,
+          "mean_false_findings": 1.15,
+          "mean_omissions_in_checklist": 0.05,
+          "mean_omissions_outside_checklist": 0.15,
+          "mean_wrong_loc_side_sev": 0.15,
+          "pct_with_any_omission": 20.0,
+          "pct_with_any_overcall": 70.0,
+          "pct_with_major_error": 45.0,
+          "pct_without_major_error": 55.0
+        },
+        "overall": {
+          "cases_evaluated": 70,
+          "mean_concordance_1_to_5": 3.19,
+          "mean_false_findings": 1.14,
+          "mean_omissions_in_checklist": 0.54,
+          "mean_omissions_outside_checklist": 0.3,
+          "mean_wrong_loc_side_sev": 0.51,
+          "pct_with_any_omission": 47.1,
+          "pct_with_any_overcall": 68.6,
+          "pct_with_major_error": 60.0,
+          "pct_without_major_error": 40.0
+        }
+      }
+    ],
+    "provenance_url": "https://huggingface.co/datasets/Forithmus/MR-RATE",
+    "schema_version": "1.0",
+    "sequences": [
+      "axial FLAIR (12)",
+      "axial T2w (12)",
+      "axial SWI (12)",
+      "sagittal T1w (12)"
+    ],
+    "track_id": "mri_brain_rate"
+  },
+  "ct_longitudinal_priors": {
+    "by_model_and_arm": {
+      "claude-fable-5-2": {
+        "arms": {
+          "A_current_only": {
+            "background_concordant_despite_change_miss_pct": 53.3,
+            "explicit_interval_change_correct_pct": 0.0,
+            "false_change_overcall_pct_stable": 20.0,
+            "major_error_rate_all": 70.0,
+            "major_error_rate_change": 73.3,
+            "major_error_rate_stable": 60.0,
+            "mean_concordance_all": 3.05,
+            "mean_concordance_change": 3.0,
+            "mean_concordance_stable": 3.2,
+            "mean_false_overcalls": 1.4,
+            "mean_major_omissions": 1.5,
+            "n": 20,
+            "n_interval_change": 15,
+            "n_stable_control": 5,
+            "prior_carryover_parroting_pct_change": 13.3,
+            "target_change_accurate_pct": 33.3,
+            "target_change_missed_pct": 13.3,
+            "target_change_partial_pct": 53.3
+          },
+          "B_prior_images_only": {
+            "background_concordant_despite_change_miss_pct": 46.7,
+            "explicit_interval_change_correct_pct": 20.0,
+            "false_change_overcall_pct_stable": 40.0,
+            "major_error_rate_all": 85.0,
+            "major_error_rate_change": 80.0,
+            "major_error_rate_stable": 100.0,
+            "mean_concordance_all": 2.85,
+            "mean_concordance_change": 2.93,
+            "mean_concordance_stable": 2.6,
+            "mean_false_overcalls": 1.55,
+            "mean_major_omissions": 1.55,
+            "n": 20,
+            "n_interval_change": 15,
+            "n_stable_control": 5,
+            "prior_carryover_parroting_pct_change": 20.0,
+            "target_change_accurate_pct": 40.0,
+            "target_change_missed_pct": 0.0,
+            "target_change_partial_pct": 60.0
+          },
+          "C_prior_images_and_report": {
+            "background_concordant_despite_change_miss_pct": 86.7,
+            "explicit_interval_change_correct_pct": 46.7,
+            "false_change_overcall_pct_stable": 40.0,
+            "major_error_rate_all": 55.0,
+            "major_error_rate_change": 60.0,
+            "major_error_rate_stable": 40.0,
+            "mean_concordance_all": 3.3,
+            "mean_concordance_change": 3.13,
+            "mean_concordance_stable": 3.8,
+            "mean_false_overcalls": 1.2,
+            "mean_major_omissions": 1.0,
+            "n": 20,
+            "n_interval_change": 15,
+            "n_stable_control": 5,
+            "prior_carryover_parroting_pct_change": 20.0,
+            "target_change_accurate_pct": 46.7,
+            "target_change_missed_pct": 6.7,
+            "target_change_partial_pct": 46.7
+          }
+        },
+        "display_name": "Claude Fable 5.2"
+      },
+      "gemini-4-neon": {
+        "arms": {
+          "A_current_only": {
+            "background_concordant_despite_change_miss_pct": 53.3,
+            "explicit_interval_change_correct_pct": 0.0,
+            "false_change_overcall_pct_stable": 0.0,
+            "major_error_rate_all": 75.0,
+            "major_error_rate_change": 73.3,
+            "major_error_rate_stable": 80.0,
+            "mean_concordance_all": 2.8,
+            "mean_concordance_change": 2.8,
+            "mean_concordance_stable": 2.8,
+            "mean_false_overcalls": 1.05,
+            "mean_major_omissions": 1.95,
+            "n": 20,
+            "n_interval_change": 15,
+            "n_stable_control": 5,
+            "prior_carryover_parroting_pct_change": 6.7,
+            "target_change_accurate_pct": 33.3,
+            "target_change_missed_pct": 20.0,
+            "target_change_partial_pct": 46.7
+          },
+          "B_prior_images_only": {
+            "background_concordant_despite_change_miss_pct": 60.0,
+            "explicit_interval_change_correct_pct": 46.7,
+            "false_change_overcall_pct_stable": 60.0,
+            "major_error_rate_all": 70.0,
+            "major_error_rate_change": 66.7,
+            "major_error_rate_stable": 80.0,
+            "mean_concordance_all": 2.8,
+            "mean_concordance_change": 2.93,
+            "mean_concordance_stable": 2.4,
+            "mean_false_overcalls": 1.5,
+            "mean_major_omissions": 1.7,
+            "n": 20,
+            "n_interval_change": 15,
+            "n_stable_control": 5,
+            "prior_carryover_parroting_pct_change": 26.7,
+            "target_change_accurate_pct": 46.7,
+            "target_change_missed_pct": 13.3,
+            "target_change_partial_pct": 40.0
+          },
+          "C_prior_images_and_report": {
+            "background_concordant_despite_change_miss_pct": 73.3,
+            "explicit_interval_change_correct_pct": 40.0,
+            "false_change_overcall_pct_stable": 40.0,
+            "major_error_rate_all": 60.0,
+            "major_error_rate_change": 60.0,
+            "major_error_rate_stable": 60.0,
+            "mean_concordance_all": 3.2,
+            "mean_concordance_change": 3.13,
+            "mean_concordance_stable": 3.4,
+            "mean_false_overcalls": 1.15,
+            "mean_major_omissions": 1.3,
+            "n": 20,
+            "n_interval_change": 15,
+            "n_stable_control": 5,
+            "prior_carryover_parroting_pct_change": 26.7,
+            "target_change_accurate_pct": 46.7,
+            "target_change_missed_pct": 13.3,
+            "target_change_partial_pct": 40.0
+          }
+        },
+        "display_name": "Gemini 4 Neon"
+      },
+      "gpt-6.3-astra": {
+        "arms": {
+          "A_current_only": {
+            "background_concordant_despite_change_miss_pct": 80.0,
+            "explicit_interval_change_correct_pct": 0.0,
+            "false_change_overcall_pct_stable": 0.0,
+            "major_error_rate_all": 55.0,
+            "major_error_rate_change": 60.0,
+            "major_error_rate_stable": 40.0,
+            "mean_concordance_all": 3.3,
+            "mean_concordance_change": 3.27,
+            "mean_concordance_stable": 3.4,
+            "mean_false_overcalls": 1.15,
+            "mean_major_omissions": 1.0,
+            "n": 20,
+            "n_interval_change": 15,
+            "n_stable_control": 5,
+            "prior_carryover_parroting_pct_change": 6.7,
+            "target_change_accurate_pct": 46.7,
+            "target_change_missed_pct": 6.7,
+            "target_change_partial_pct": 46.7
+          },
+          "B_prior_images_only": {
+            "background_concordant_despite_change_miss_pct": 93.3,
+            "explicit_interval_change_correct_pct": 46.7,
+            "false_change_overcall_pct_stable": 40.0,
+            "major_error_rate_all": 70.0,
+            "major_error_rate_change": 66.7,
+            "major_error_rate_stable": 80.0,
+            "mean_concordance_all": 3.25,
+            "mean_concordance_change": 3.33,
+            "mean_concordance_stable": 3.0,
+            "mean_false_overcalls": 1.2,
+            "mean_major_omissions": 0.85,
+            "n": 20,
+            "n_interval_change": 15,
+            "n_stable_control": 5,
+            "prior_carryover_parroting_pct_change": 26.7,
+            "target_change_accurate_pct": 53.3,
+            "target_change_missed_pct": 13.3,
+            "target_change_partial_pct": 33.3
+          },
+          "C_prior_images_and_report": {
+            "background_concordant_despite_change_miss_pct": 93.3,
+            "explicit_interval_change_correct_pct": 60.0,
+            "false_change_overcall_pct_stable": 60.0,
+            "major_error_rate_all": 55.0,
+            "major_error_rate_change": 53.3,
+            "major_error_rate_stable": 60.0,
+            "mean_concordance_all": 3.35,
+            "mean_concordance_change": 3.27,
+            "mean_concordance_stable": 3.6,
+            "mean_false_overcalls": 0.9,
+            "mean_major_omissions": 0.7,
+            "n": 20,
+            "n_interval_change": 15,
+            "n_stable_control": 5,
+            "prior_carryover_parroting_pct_change": 6.7,
+            "target_change_accurate_pct": 60.0,
+            "target_change_missed_pct": 6.7,
+            "target_change_partial_pct": 33.3
+          }
+        },
+        "display_name": "GPT-6.3 Astra"
+      }
+    },
+    "cohort": {
+      "interval_change_cases": 15,
+      "median_interval_days": 84,
+      "median_native_slices_current": 236,
+      "stable_control_cases": 5,
+      "total_patients": 20
+    },
+    "generated_at": "2026-12-20T13:21:14.548007+00:00",
+    "input_method": "complete_native_3d_nifti_volume_workstation",
+    "pooled_by_arm": {
+      "A_current_only": {
+        "background_concordant_despite_change_miss_pct": 62.2,
+        "explicit_interval_change_correct_pct": 0.0,
+        "false_change_overcall_pct_stable": 6.7,
+        "major_error_rate_all": 66.7,
+        "major_error_rate_change": 68.9,
+        "major_error_rate_stable": 60.0,
+        "mean_concordance_all": 3.05,
+        "mean_concordance_change": 3.02,
+        "mean_concordance_stable": 3.13,
+        "mean_false_overcalls": 1.2,
+        "mean_major_omissions": 1.48,
+        "n": 60,
+        "n_interval_change": 45,
+        "n_stable_control": 15,
+        "prior_carryover_parroting_pct_change": 8.9,
+        "target_change_accurate_pct": 37.8,
+        "target_change_missed_pct": 13.3,
+        "target_change_partial_pct": 48.9
+      },
+      "B_prior_images_only": {
+        "background_concordant_despite_change_miss_pct": 66.7,
+        "explicit_interval_change_correct_pct": 37.8,
+        "false_change_overcall_pct_stable": 46.7,
+        "major_error_rate_all": 75.0,
+        "major_error_rate_change": 71.1,
+        "major_error_rate_stable": 86.7,
+        "mean_concordance_all": 2.97,
+        "mean_concordance_change": 3.07,
+        "mean_concordance_stable": 2.67,
+        "mean_false_overcalls": 1.42,
+        "mean_major_omissions": 1.37,
+        "n": 60,
+        "n_interval_change": 45,
+        "n_stable_control": 15,
+        "prior_carryover_parroting_pct_change": 24.4,
+        "target_change_accurate_pct": 46.7,
+        "target_change_missed_pct": 8.9,
+        "target_change_partial_pct": 44.4
+      },
+      "C_prior_images_and_report": {
+        "background_concordant_despite_change_miss_pct": 84.4,
+        "explicit_interval_change_correct_pct": 48.9,
+        "false_change_overcall_pct_stable": 46.7,
+        "major_error_rate_all": 56.7,
+        "major_error_rate_change": 57.8,
+        "major_error_rate_stable": 53.3,
+        "mean_concordance_all": 3.28,
+        "mean_concordance_change": 3.18,
+        "mean_concordance_stable": 3.6,
+        "mean_false_overcalls": 1.08,
+        "mean_major_omissions": 1.0,
+        "n": 60,
+        "n_interval_change": 45,
+        "n_stable_control": 15,
+        "prior_carryover_parroting_pct_change": 17.8,
+        "target_change_accurate_pct": 51.1,
+        "target_change_missed_pct": 8.9,
+        "target_change_partial_pct": 40.0
+      }
+    }
+  },
+  "full_report_hedging": {
+    "brain_mri": {
+      "hedged_flagged_errors_total": 139,
+      "matched_flagged_errors_total": 540,
+      "models": [
+        {
+          "cases": 70,
+          "display_name": "GPT-6.3 Astra (High)",
+          "hedged_flagged_errors": 23,
+          "mean_excess_hedges_vs_rad": 0.83,
+          "mean_hedges": 1.11,
+          "median_excess_hedges_vs_rad": 1.0,
+          "median_hedges": 1.0,
+          "median_hedges_per_100w": 0.42,
+          "median_length_ratio_vs_rad": 1.82,
+          "median_words": 214,
+          "model_id": "gpt-6.3-astra",
+          "pct_flagged_errors_hedged": 20.5,
+          "pct_reports_with_hedge": 61.4,
+          "pct_with_technical_caveat": 78.6,
+          "total_matched_flagged_errors": 112
+        },
+        {
+          "cases": 70,
+          "display_name": "Claude Fable 5.2 (High)",
+          "hedged_flagged_errors": 58,
+          "mean_excess_hedges_vs_rad": 4.19,
+          "mean_hedges": 4.47,
+          "median_excess_hedges_vs_rad": 4.0,
+          "median_hedges": 4.0,
+          "median_hedges_per_100w": 0.73,
+          "median_length_ratio_vs_rad": 4.63,
+          "median_words": 554,
+          "model_id": "claude-fable-5-2",
+          "pct_flagged_errors_hedged": 32.0,
+          "pct_reports_with_hedge": 98.6,
+          "pct_with_technical_caveat": 14.3,
+          "total_matched_flagged_errors": 181
+        },
+        {
+          "cases": 70,
+          "display_name": "Gemini 4 Neon (High)",
+          "hedged_flagged_errors": 36,
+          "mean_excess_hedges_vs_rad": 2.73,
+          "mean_hedges": 3.01,
+          "median_excess_hedges_vs_rad": 3.0,
+          "median_hedges": 3.0,
+          "median_hedges_per_100w": 0.38,
+          "median_length_ratio_vs_rad": 5.76,
+          "median_words": 714,
+          "model_id": "gemini-4-neon",
+          "pct_flagged_errors_hedged": 24.5,
+          "pct_reports_with_hedge": 88.6,
+          "pct_with_technical_caveat": 32.9,
+          "total_matched_flagged_errors": 147
+        },
+        {
+          "cases": 70,
+          "display_name": "GPT-6.2 Astra (High)",
+          "hedged_flagged_errors": 22,
+          "mean_excess_hedges_vs_rad": 0.59,
+          "mean_hedges": 0.87,
+          "median_excess_hedges_vs_rad": 1.0,
+          "median_hedges": 1.0,
+          "median_hedges_per_100w": 0.49,
+          "median_length_ratio_vs_rad": 1.42,
+          "median_words": 185,
+          "model_id": "gpt-6.2-astra",
+          "pct_flagged_errors_hedged": 22.0,
+          "pct_reports_with_hedge": 61.4,
+          "pct_with_technical_caveat": 14.3,
+          "total_matched_flagged_errors": 100
+        }
+      ],
+      "pct_flagged_errors_hedged_overall": 25.7,
+      "radiologist_reference": {
+        "cases": 70,
+        "mean_hedges": 0.29,
+        "median_hedges": 0.0,
+        "median_hedges_per_100w": 0.0,
+        "median_words": 112.0,
+        "pct_reports_with_hedge": 14.3,
+        "pct_with_technical_caveat": 0.0
+      }
+    },
+    "cohort_counts": {
+      "brain_mri": 70,
+      "ct": 70,
+      "overall": 140
+    },
+    "ct": {
+      "hedged_flagged_errors_total": 158,
+      "matched_flagged_errors_total": 739,
+      "models": [
+        {
+          "cases": 70,
+          "display_name": "GPT-6.3 Astra (High)",
+          "hedged_flagged_errors": 19,
+          "mean_excess_hedges_vs_rad": -0.79,
+          "mean_hedges": 1.19,
+          "median_excess_hedges_vs_rad": 0.0,
+          "median_hedges": 1.0,
+          "median_hedges_per_100w": 0.39,
+          "median_length_ratio_vs_rad": 0.74,
+          "median_words": 220,
+          "model_id": "gpt-6.3-astra",
+          "pct_flagged_errors_hedged": 12.5,
+          "pct_reports_with_hedge": 65.7,
+          "pct_with_technical_caveat": 17.1,
+          "total_matched_flagged_errors": 152
+        },
+        {
+          "cases": 70,
+          "display_name": "Claude Fable 5.2 (High)",
+          "hedged_flagged_errors": 63,
+          "mean_excess_hedges_vs_rad": 2.94,
+          "mean_hedges": 4.91,
+          "median_excess_hedges_vs_rad": 3.0,
+          "median_hedges": 5.0,
+          "median_hedges_per_100w": 0.96,
+          "median_length_ratio_vs_rad": 1.67,
+          "median_words": 482,
+          "model_id": "claude-fable-5-2",
+          "pct_flagged_errors_hedged": 27.0,
+          "pct_reports_with_hedge": 97.1,
+          "pct_with_technical_caveat": 7.1,
+          "total_matched_flagged_errors": 233
+        },
+        {
+          "cases": 70,
+          "display_name": "Gemini 4 Neon (High)",
+          "hedged_flagged_errors": 59,
+          "mean_excess_hedges_vs_rad": 2.2,
+          "mean_hedges": 4.17,
+          "median_excess_hedges_vs_rad": 2.0,
+          "median_hedges": 4.0,
+          "median_hedges_per_100w": 0.53,
+          "median_length_ratio_vs_rad": 2.3,
+          "median_words": 698,
+          "model_id": "gemini-4-neon",
+          "pct_flagged_errors_hedged": 28.6,
+          "pct_reports_with_hedge": 90.0,
+          "pct_with_technical_caveat": 48.6,
+          "total_matched_flagged_errors": 206
+        },
+        {
+          "cases": 70,
+          "display_name": "GPT-6.2 Astra (High)",
+          "hedged_flagged_errors": 17,
+          "mean_excess_hedges_vs_rad": -1.17,
+          "mean_hedges": 0.8,
+          "median_excess_hedges_vs_rad": -1.0,
+          "median_hedges": 1.0,
+          "median_hedges_per_100w": 0.33,
+          "median_length_ratio_vs_rad": 0.64,
+          "median_words": 190,
+          "model_id": "gpt-6.2-astra",
+          "pct_flagged_errors_hedged": 11.5,
+          "pct_reports_with_hedge": 51.4,
+          "pct_with_technical_caveat": 1.4,
+          "total_matched_flagged_errors": 148
+        }
+      ],
+      "pct_flagged_errors_hedged_overall": 21.4,
+      "radiologist_reference": {
+        "cases": 70,
+        "mean_hedges": 1.97,
+        "median_hedges": 1.0,
+        "median_hedges_per_100w": 0.47,
+        "median_words": 283.0,
+        "pct_reports_with_hedge": 58.6,
+        "pct_with_technical_caveat": 20.0
+      }
+    },
+    "generated_at": "2026-12-20T10:02:29.243451+00:00",
+    "overall": {
+      "hedged_flagged_errors_total": 297,
+      "matched_flagged_errors_total": 1279,
+      "models": [
+        {
+          "cases": 140,
+          "display_name": "GPT-6.3 Astra (High)",
+          "hedged_flagged_errors": 42,
+          "mean_excess_hedges_vs_rad": 0.02,
+          "mean_hedges": 1.15,
+          "median_excess_hedges_vs_rad": 0.0,
+          "median_hedges": 1.0,
+          "median_hedges_per_100w": 0.41,
+          "median_length_ratio_vs_rad": 1.13,
+          "median_words": 216,
+          "model_id": "gpt-6.3-astra",
+          "pct_flagged_errors_hedged": 15.9,
+          "pct_reports_with_hedge": 63.6,
+          "pct_with_technical_caveat": 47.9,
+          "total_matched_flagged_errors": 264
+        },
+        {
+          "cases": 140,
+          "display_name": "Claude Fable 5.2 (High)",
+          "hedged_flagged_errors": 121,
+          "mean_excess_hedges_vs_rad": 3.56,
+          "mean_hedges": 4.69,
+          "median_excess_hedges_vs_rad": 3.0,
+          "median_hedges": 4.0,
+          "median_hedges_per_100w": 0.82,
+          "median_length_ratio_vs_rad": 2.67,
+          "median_words": 528,
+          "model_id": "claude-fable-5-2",
+          "pct_flagged_errors_hedged": 29.2,
+          "pct_reports_with_hedge": 97.9,
+          "pct_with_technical_caveat": 10.7,
+          "total_matched_flagged_errors": 414
+        },
+        {
+          "cases": 140,
+          "display_name": "Gemini 4 Neon (High)",
+          "hedged_flagged_errors": 95,
+          "mean_excess_hedges_vs_rad": 2.46,
+          "mean_hedges": 3.59,
+          "median_excess_hedges_vs_rad": 2.0,
+          "median_hedges": 3.0,
+          "median_hedges_per_100w": 0.49,
+          "median_length_ratio_vs_rad": 3.63,
+          "median_words": 710,
+          "model_id": "gemini-4-neon",
+          "pct_flagged_errors_hedged": 26.9,
+          "pct_reports_with_hedge": 89.3,
+          "pct_with_technical_caveat": 40.7,
+          "total_matched_flagged_errors": 353
+        },
+        {
+          "cases": 140,
+          "display_name": "GPT-6.2 Astra (High)",
+          "hedged_flagged_errors": 39,
+          "mean_excess_hedges_vs_rad": -0.29,
+          "mean_hedges": 0.84,
+          "median_excess_hedges_vs_rad": 0.0,
+          "median_hedges": 1.0,
+          "median_hedges_per_100w": 0.46,
+          "median_length_ratio_vs_rad": 0.97,
+          "median_words": 186,
+          "model_id": "gpt-6.2-astra",
+          "pct_flagged_errors_hedged": 15.7,
+          "pct_reports_with_hedge": 56.4,
+          "pct_with_technical_caveat": 7.9,
+          "total_matched_flagged_errors": 248
+        }
+      ],
+      "pct_flagged_errors_hedged_overall": 23.2,
+      "radiologist_reference": {
+        "cases": 140,
+        "mean_hedges": 1.13,
+        "median_hedges": 0.0,
+        "median_hedges_per_100w": 0.0,
+        "median_words": 192.0,
+        "pct_reports_with_hedge": 36.4,
+        "pct_with_technical_caveat": 10.0
+      }
+    }
+  },
+  "tracks": [
+    {
+      "track": {
+        "id": "xray_msk_fracture",
+        "name": "MSK X-ray Fracture",
+        "modality": "xray",
+        "dataset": "OrthoFrac-XR v1 (integrity-cleaned)",
+        "license": "CC-BY-4.0",
+        "provenance_url": "https://doi.org/10.6084/m9.figshare.32021085.v1"
+      },
+      "entries": [
+        {
+          "model_name": "gpt-6.2-astra",
+          "display_name": "GPT-6.2 Astra (High)",
+          "family": "OpenAI",
+          "category": "frontier_cloud",
+          "cases_total": 100,
+          "cases_valid": 100,
+          "protocol": {
+            "kind": "2d_single",
+            "format": "png",
+            "max_edge": 1024
+          },
+          "manifest_sha256": "da8a0485f1c649df4f3701ef78c993d9835be2b2b87360be0cd4c444d35d7f73",
+          "metrics": {
+            "cases_attempted": 100,
+            "cases_failed": 0,
+            "cases_total": 100,
+            "cases_valid": 100,
+            "coverage": 0.99,
+            "macro_brier": 0.1031,
+            "macro_ece": 0.0853,
+            "macro_roc_auc": 0.9518,
+            "median_latency_seconds": 8.47,
+            "modality": "xray",
+            "primary_ece": 0.0853,
+            "primary_roc_auc": 0.9518,
+            "primary_sensitivity": 0.9,
+            "primary_specificity": 0.84,
+            "primary_target": "fracture",
+            "track_id": "xray_msk_fracture",
+            "track_name": "MSK X-ray Fracture"
+          }
+        },
+        {
+          "model_name": "claude-opus-5-5",
+          "display_name": "Claude Opus 5.5 (High)",
+          "family": "Anthropic",
+          "category": "frontier_cloud",
+          "cases_total": 100,
+          "cases_valid": 100,
+          "protocol": {
+            "kind": "2d_single",
+            "format": "png",
+            "max_edge": 1024
+          },
+          "manifest_sha256": "da8a0485f1c649df4f3701ef78c993d9835be2b2b87360be0cd4c444d35d7f73",
+          "metrics": {
+            "cases_attempted": 100,
+            "cases_failed": 0,
+            "cases_total": 100,
+            "cases_valid": 100,
+            "coverage": 1.0,
+            "macro_brier": 0.105,
+            "macro_ece": 0.1044,
+            "macro_roc_auc": 0.9492,
+            "median_latency_seconds": 7.97,
+            "modality": "xray",
+            "primary_ece": 0.1044,
+            "primary_roc_auc": 0.9492,
+            "primary_sensitivity": 0.84,
+            "primary_specificity": 0.88,
+            "primary_target": "fracture",
+            "track_id": "xray_msk_fracture",
+            "track_name": "MSK X-ray Fracture"
+          }
+        },
+        {
+          "model_name": "claude-fable-5-2",
+          "display_name": "Claude Fable 5.2 (High)",
+          "family": "Anthropic",
+          "category": "frontier_cloud",
+          "cases_total": 100,
+          "cases_valid": 100,
+          "protocol": {
+            "kind": "2d_single",
+            "format": "png",
+            "max_edge": 1024
+          },
+          "manifest_sha256": "da8a0485f1c649df4f3701ef78c993d9835be2b2b87360be0cd4c444d35d7f73",
+          "metrics": {
+            "cases_attempted": 100,
+            "cases_failed": 0,
+            "cases_total": 100,
+            "cases_valid": 100,
+            "coverage": 1.0,
+            "macro_brier": 0.1181,
+            "macro_ece": 0.1513,
+            "macro_roc_auc": 0.9402,
+            "median_latency_seconds": 11.41,
+            "modality": "xray",
+            "primary_ece": 0.1513,
+            "primary_roc_auc": 0.9402,
+            "primary_sensitivity": 0.92,
+            "primary_specificity": 0.68,
+            "primary_target": "fracture",
+            "track_id": "xray_msk_fracture",
+            "track_name": "MSK X-ray Fracture"
+          }
+        },
+        {
+          "model_name": "gpt-6.3-astra",
+          "display_name": "GPT-6.3 Astra (High)",
+          "family": "OpenAI",
+          "category": "frontier_cloud",
+          "cases_total": 100,
+          "cases_valid": 100,
+          "protocol": {
+            "kind": "2d_single",
+            "format": "png",
+            "max_edge": 1024
+          },
+          "manifest_sha256": "da8a0485f1c649df4f3701ef78c993d9835be2b2b87360be0cd4c444d35d7f73",
+          "metrics": {
+            "cases_attempted": 100,
+            "cases_failed": 0,
+            "cases_total": 100,
+            "cases_valid": 100,
+            "coverage": 0.99,
+            "macro_brier": 0.1253,
+            "macro_ece": 0.1063,
+            "macro_roc_auc": 0.9342,
+            "median_latency_seconds": 9.86,
+            "modality": "xray",
+            "primary_ece": 0.1063,
+            "primary_roc_auc": 0.9342,
+            "primary_sensitivity": 0.8,
+            "primary_specificity": 0.88,
+            "primary_target": "fracture",
+            "track_id": "xray_msk_fracture",
+            "track_name": "MSK X-ray Fracture"
+          }
+        },
+        {
+          "model_name": "gpt-6.2-sol",
+          "display_name": "GPT-6.2 Sol (High)",
+          "family": "OpenAI",
+          "category": "frontier_cloud",
+          "cases_total": 100,
+          "cases_valid": 100,
+          "protocol": {
+            "kind": "2d_single",
+            "format": "png",
+            "max_edge": 1024
+          },
+          "manifest_sha256": "da8a0485f1c649df4f3701ef78c993d9835be2b2b87360be0cd4c444d35d7f73",
+          "metrics": {
+            "cases_attempted": 100,
+            "cases_failed": 0,
+            "cases_total": 100,
+            "cases_valid": 100,
+            "coverage": 0.99,
+            "macro_brier": 0.1092,
+            "macro_ece": 0.0677,
+            "macro_roc_auc": 0.9318,
+            "median_latency_seconds": 10.23,
+            "modality": "xray",
+            "primary_ece": 0.0677,
+            "primary_roc_auc": 0.9318,
+            "primary_sensitivity": 0.86,
+            "primary_specificity": 0.86,
+            "primary_target": "fracture",
+            "track_id": "xray_msk_fracture",
+            "track_name": "MSK X-ray Fracture"
+          }
+        },
+        {
+          "model_name": "gemini-4-neon",
+          "display_name": "Gemini 4 Neon (High)",
+          "family": "Google",
+          "category": "frontier_cloud",
+          "cases_total": 100,
+          "cases_valid": 100,
+          "protocol": {
+            "kind": "2d_single",
+            "format": "png",
+            "max_edge": 1024
+          },
+          "manifest_sha256": "da8a0485f1c649df4f3701ef78c993d9835be2b2b87360be0cd4c444d35d7f73",
+          "metrics": {
+            "cases_attempted": 100,
+            "cases_failed": 0,
+            "cases_total": 100,
+            "cases_valid": 100,
+            "coverage": 0.98,
+            "macro_brier": 0.1091,
+            "macro_ece": 0.06,
+            "macro_roc_auc": 0.9218,
+            "median_latency_seconds": 39.98,
+            "modality": "xray",
+            "primary_ece": 0.06,
+            "primary_roc_auc": 0.9218,
+            "primary_sensitivity": 0.8,
+            "primary_specificity": 0.92,
+            "primary_target": "fracture",
+            "track_id": "xray_msk_fracture",
+            "track_name": "MSK X-ray Fracture"
+          }
+        },
+        {
+          "model_name": "claude-sonnet-5-5",
+          "display_name": "Claude Sonnet 5.5 (High)",
+          "family": "Anthropic",
+          "category": "frontier_cloud",
+          "cases_total": 100,
+          "cases_valid": 100,
+          "protocol": {
+            "kind": "2d_single",
+            "format": "png",
+            "max_edge": 1024
+          },
+          "manifest_sha256": "da8a0485f1c649df4f3701ef78c993d9835be2b2b87360be0cd4c444d35d7f73",
+          "metrics": {
+            "cases_attempted": 100,
+            "cases_failed": 0,
+            "cases_total": 100,
+            "cases_valid": 100,
+            "coverage": 1.0,
+            "macro_brier": 0.1335,
+            "macro_ece": 0.0755,
+            "macro_roc_auc": 0.8998,
+            "median_latency_seconds": 6.94,
+            "modality": "xray",
+            "primary_ece": 0.0755,
+            "primary_roc_auc": 0.8998,
+            "primary_sensitivity": 0.76,
+            "primary_specificity": 0.9,
+            "primary_target": "fracture",
+            "track_id": "xray_msk_fracture",
+            "track_name": "MSK X-ray Fracture"
+          }
+        },
+        {
+          "model_name": "google/medgemma-2-26B-A4B-it",
+          "display_name": "MedGemma 2 26B MoE (Thinking)",
+          "family": "Google Health AI",
+          "category": "medical_open_weight",
+          "cases_total": 100,
+          "cases_valid": 100,
+          "protocol": {
+            "kind": "2d_single",
+            "format": "png",
+            "max_edge": 1024
+          },
+          "manifest_sha256": "da8a0485f1c649df4f3701ef78c993d9835be2b2b87360be0cd4c444d35d7f73",
+          "metrics": {
+            "cases_attempted": 100,
+            "cases_failed": 0,
+            "cases_total": 100,
+            "cases_valid": 100,
+            "coverage": 1.0,
+            "macro_brier": 0.2404,
+            "macro_ece": 0.2213,
+            "macro_roc_auc": 0.7892,
+            "median_latency_seconds": 12.81,
+            "modality": "xray",
+            "primary_ece": 0.2213,
+            "primary_roc_auc": 0.7892,
+            "primary_sensitivity": 0.66,
+            "primary_specificity": 0.8,
+            "primary_target": "fracture",
+            "track_id": "xray_msk_fracture",
+            "track_name": "MSK X-ray Fracture"
+          }
+        }
+      ]
+    },
+    {
+      "track": {
+        "id": "xray_chest_multi",
+        "name": "Chest X-ray Multi-Pathology",
+        "modality": "xray",
+        "dataset": "ChestX-Det (fixed test split)",
+        "license": "Apache-2.0",
+        "provenance_url": "https://github.com/Deepwise-AILab/ChestX-Det-Dataset"
+      },
+      "entries": [
+        {
+          "model_name": "gpt-6.2-astra",
+          "display_name": "GPT-6.2 Astra (High)",
+          "family": "OpenAI",
+          "category": "frontier_cloud",
+          "cases_total": 120,
+          "cases_valid": 120,
+          "protocol": {
+            "kind": "2d_single",
+            "format": "png",
+            "max_edge": 1024
+          },
+          "manifest_sha256": "3093fc661e984d8276bb1adbd9bb64e73f8ab9608a9a41cbe3280151b5c255d1",
+          "metrics": {
+            "cases_attempted": 120,
+            "cases_failed": 0,
+            "cases_total": 120,
+            "cases_valid": 120,
+            "coverage": 1.0,
+            "macro_brier": 0.1938,
+            "macro_ece": 0.2004,
+            "macro_roc_auc": 0.8629,
+            "median_latency_seconds": 12.32,
+            "modality": "xray",
+            "primary_ece": 0.0905,
+            "primary_roc_auc": 0.9466,
+            "primary_sensitivity": 0.5714,
+            "primary_specificity": 0.9674,
+            "primary_target": "pneumothorax",
+            "track_id": "xray_chest_multi",
+            "track_name": "Chest X-ray Multi-Pathology"
+          }
+        },
+        {
+          "model_name": "gpt-6.3-astra",
+          "display_name": "GPT-6.3 Astra (High)",
+          "family": "OpenAI",
+          "category": "frontier_cloud",
+          "cases_total": 120,
+          "cases_valid": 120,
+          "protocol": {
+            "kind": "2d_single",
+            "format": "png",
+            "max_edge": 1024
+          },
+          "manifest_sha256": "3093fc661e984d8276bb1adbd9bb64e73f8ab9608a9a41cbe3280151b5c255d1",
+          "metrics": {
+            "cases_attempted": 120,
+            "cases_failed": 0,
+            "cases_total": 120,
+            "cases_valid": 120,
+            "coverage": 1.0,
+            "macro_brier": 0.1762,
+            "macro_ece": 0.1756,
+            "macro_roc_auc": 0.8601,
+            "median_latency_seconds": 15.27,
+            "modality": "xray",
+            "primary_ece": 0.098,
+            "primary_roc_auc": 0.9381,
+            "primary_sensitivity": 0.4643,
+            "primary_specificity": 0.9565,
+            "primary_target": "pneumothorax",
+            "track_id": "xray_chest_multi",
+            "track_name": "Chest X-ray Multi-Pathology"
+          }
+        },
+        {
+          "model_name": "gpt-6.2-sol",
+          "display_name": "GPT-6.2 Sol (High)",
+          "family": "OpenAI",
+          "category": "frontier_cloud",
+          "cases_total": 120,
+          "cases_valid": 120,
+          "protocol": {
+            "kind": "2d_single",
+            "format": "png",
+            "max_edge": 1024
+          },
+          "manifest_sha256": "3093fc661e984d8276bb1adbd9bb64e73f8ab9608a9a41cbe3280151b5c255d1",
+          "metrics": {
+            "cases_attempted": 120,
+            "cases_failed": 0,
+            "cases_total": 120,
+            "cases_valid": 120,
+            "coverage": 1.0,
+            "macro_brier": 0.1977,
+            "macro_ece": 0.2062,
+            "macro_roc_auc": 0.8418,
+            "median_latency_seconds": 13.97,
+            "modality": "xray",
+            "primary_ece": 0.1302,
+            "primary_roc_auc": 0.9152,
+            "primary_sensitivity": 0.3214,
+            "primary_specificity": 0.9891,
+            "primary_target": "pneumothorax",
+            "track_id": "xray_chest_multi",
+            "track_name": "Chest X-ray Multi-Pathology"
+          }
+        },
+        {
+          "model_name": "gemini-4-neon",
+          "display_name": "Gemini 4 Neon (High)",
+          "family": "Google",
+          "category": "frontier_cloud",
+          "cases_total": 120,
+          "cases_valid": 120,
+          "protocol": {
+            "kind": "2d_single",
+            "format": "png",
+            "max_edge": 1024
+          },
+          "manifest_sha256": "3093fc661e984d8276bb1adbd9bb64e73f8ab9608a9a41cbe3280151b5c255d1",
+          "metrics": {
+            "cases_attempted": 120,
+            "cases_failed": 0,
+            "cases_total": 120,
+            "cases_valid": 120,
+            "coverage": 1.0,
+            "macro_brier": 0.1875,
+            "macro_ece": 0.1667,
+            "macro_roc_auc": 0.7792,
+            "median_latency_seconds": 71.34,
+            "modality": "xray",
+            "primary_ece": 0.1232,
+            "primary_roc_auc": 0.8356,
+            "primary_sensitivity": 0.2143,
+            "primary_specificity": 1.0,
+            "primary_target": "pneumothorax",
+            "track_id": "xray_chest_multi",
+            "track_name": "Chest X-ray Multi-Pathology"
+          }
+        },
+        {
+          "model_name": "claude-sonnet-5-5",
+          "display_name": "Claude Sonnet 5.5 (High)",
+          "family": "Anthropic",
+          "category": "frontier_cloud",
+          "cases_total": 120,
+          "cases_valid": 120,
+          "protocol": {
+            "kind": "2d_single",
+            "format": "png",
+            "max_edge": 1024
+          },
+          "manifest_sha256": "3093fc661e984d8276bb1adbd9bb64e73f8ab9608a9a41cbe3280151b5c255d1",
+          "metrics": {
+            "cases_attempted": 120,
+            "cases_failed": 0,
+            "cases_total": 120,
+            "cases_valid": 120,
+            "coverage": 1.0,
+            "macro_brier": 0.1924,
+            "macro_ece": 0.1748,
+            "macro_roc_auc": 0.7589,
+            "median_latency_seconds": 8.08,
+            "modality": "xray",
+            "primary_ece": 0.1552,
+            "primary_roc_auc": 0.7781,
+            "primary_sensitivity": 0.1429,
+            "primary_specificity": 0.9674,
+            "primary_target": "pneumothorax",
+            "track_id": "xray_chest_multi",
+            "track_name": "Chest X-ray Multi-Pathology"
+          }
+        },
+        {
+          "model_name": "claude-fable-5-2",
+          "display_name": "Claude Fable 5.2 (High)",
+          "family": "Anthropic",
+          "category": "frontier_cloud",
+          "cases_total": 120,
+          "cases_valid": 120,
+          "protocol": {
+            "kind": "2d_single",
+            "format": "png",
+            "max_edge": 1024
+          },
+          "manifest_sha256": "3093fc661e984d8276bb1adbd9bb64e73f8ab9608a9a41cbe3280151b5c255d1",
+          "metrics": {
+            "cases_attempted": 120,
+            "cases_failed": 0,
+            "cases_total": 120,
+            "cases_valid": 120,
+            "coverage": 1.0,
+            "macro_brier": 0.1872,
+            "macro_ece": 0.1517,
+            "macro_roc_auc": 0.75,
+            "median_latency_seconds": 13.94,
+            "modality": "xray",
+            "primary_ece": 0.0668,
+            "primary_roc_auc": 0.8047,
+            "primary_sensitivity": 0.5357,
+            "primary_specificity": 0.8696,
+            "primary_target": "pneumothorax",
+            "track_id": "xray_chest_multi",
+            "track_name": "Chest X-ray Multi-Pathology"
+          }
+        },
+        {
+          "model_name": "claude-opus-5-5",
+          "display_name": "Claude Opus 5.5 (High)",
+          "family": "Anthropic",
+          "category": "frontier_cloud",
+          "cases_total": 120,
+          "cases_valid": 120,
+          "protocol": {
+            "kind": "2d_single",
+            "format": "png",
+            "max_edge": 1024
+          },
+          "manifest_sha256": "3093fc661e984d8276bb1adbd9bb64e73f8ab9608a9a41cbe3280151b5c255d1",
+          "metrics": {
+            "cases_attempted": 120,
+            "cases_failed": 0,
+            "cases_total": 120,
+            "cases_valid": 120,
+            "coverage": 1.0,
+            "macro_brier": 0.1937,
+            "macro_ece": 0.1704,
+            "macro_roc_auc": 0.7422,
+            "median_latency_seconds": 10.27,
+            "modality": "xray",
+            "primary_ece": 0.1286,
+            "primary_roc_auc": 0.7681,
+            "primary_sensitivity": 0.2143,
+            "primary_specificity": 0.9565,
+            "primary_target": "pneumothorax",
+            "track_id": "xray_chest_multi",
+            "track_name": "Chest X-ray Multi-Pathology"
+          }
+        },
+        {
+          "model_name": "google/medgemma-2-26B-A4B-it",
+          "display_name": "MedGemma 2 26B MoE (Thinking)",
+          "family": "Google Health AI",
+          "category": "medical_open_weight",
+          "cases_total": 120,
+          "cases_valid": 120,
+          "protocol": {
+            "kind": "2d_single",
+            "format": "png",
+            "max_edge": 1024
+          },
+          "manifest_sha256": "3093fc661e984d8276bb1adbd9bb64e73f8ab9608a9a41cbe3280151b5c255d1",
+          "metrics": {
+            "cases_attempted": 120,
+            "cases_failed": 0,
+            "cases_total": 120,
+            "cases_valid": 120,
+            "coverage": 1.0,
+            "macro_brier": 0.2006,
+            "macro_ece": 0.1829,
+            "macro_roc_auc": 0.7133,
+            "median_latency_seconds": 27.91,
+            "modality": "xray",
+            "primary_ece": 0.141,
+            "primary_roc_auc": 0.7176,
+            "primary_sensitivity": 0.4643,
+            "primary_specificity": 0.9022,
+            "primary_target": "pneumothorax",
+            "track_id": "xray_chest_multi",
+            "track_name": "Chest X-ray Multi-Pathology"
+          }
+        }
+      ]
+    },
+    {
+      "track": {
+        "id": "mri_lumbar_spider",
+        "name": "Lumbar Spine MRI Degeneration",
+        "modality": "mri",
+        "dataset": "SPIDER Multi-Center Lumbar MRI (Zenodo 10159290)",
+        "license": "CC-BY-4.0",
+        "provenance_url": "https://doi.org/10.5281/zenodo.10159290"
+      },
+      "entries": [
+        {
+          "model_name": "gpt-6.3-astra",
+          "display_name": "GPT-6.3 Astra (High)",
+          "family": "OpenAI",
+          "category": "frontier_cloud",
+          "cases_total": 30,
+          "cases_valid": 30,
+          "protocol": {
+            "kind": "volumetric_keyframe"
+          },
+          "manifest_sha256": "2e088d5639b3c9e39c2530fc3137f9fb901be0f868a8a78ae924a5b2e2e0b8b8",
+          "metrics": {
+            "cases_attempted": 30,
+            "cases_failed": 0,
+            "cases_total": 30,
+            "cases_valid": 30,
+            "coverage": 1.0,
+            "macro_brier": 0.1431,
+            "macro_ece": 0.1378,
+            "macro_roc_auc": 0.8774,
+            "median_latency_seconds": 17.14,
+            "modality": "mri",
+            "primary_ece": 0.2217,
+            "primary_roc_auc": 0.7723,
+            "primary_sensitivity": 0.7857,
+            "primary_specificity": 0.5625,
+            "primary_target": "disc_herniation",
+            "track_id": "mri_lumbar_spider",
+            "track_name": "Lumbar Spine MRI Degeneration"
+          }
+        },
+        {
+          "model_name": "gpt-6.2-astra",
+          "display_name": "GPT-6.2 Astra (High)",
+          "family": "OpenAI",
+          "category": "frontier_cloud",
+          "cases_total": 30,
+          "cases_valid": 30,
+          "protocol": {
+            "kind": "volumetric_keyframe"
+          },
+          "manifest_sha256": "2e088d5639b3c9e39c2530fc3137f9fb901be0f868a8a78ae924a5b2e2e0b8b8",
+          "metrics": {
+            "cases_attempted": 30,
+            "cases_failed": 0,
+            "cases_total": 30,
+            "cases_valid": 30,
+            "coverage": 1.0,
+            "macro_brier": 0.1621,
+            "macro_ece": 0.1774,
+            "macro_roc_auc": 0.855,
+            "median_latency_seconds": 14.37,
+            "modality": "mri",
+            "primary_ece": 0.2797,
+            "primary_roc_auc": 0.7701,
+            "primary_sensitivity": 0.7857,
+            "primary_specificity": 0.4375,
+            "primary_target": "disc_herniation",
+            "track_id": "mri_lumbar_spider",
+            "track_name": "Lumbar Spine MRI Degeneration"
+          }
+        },
+        {
+          "model_name": "gpt-6.2-sol",
+          "display_name": "GPT-6.2 Sol (High)",
+          "family": "OpenAI",
+          "category": "frontier_cloud",
+          "cases_total": 30,
+          "cases_valid": 30,
+          "protocol": {
+            "kind": "volumetric_keyframe"
+          },
+          "manifest_sha256": "2e088d5639b3c9e39c2530fc3137f9fb901be0f868a8a78ae924a5b2e2e0b8b8",
+          "metrics": {
+            "cases_attempted": 30,
+            "cases_failed": 0,
+            "cases_total": 30,
+            "cases_valid": 30,
+            "coverage": 1.0,
+            "macro_brier": 0.1466,
+            "macro_ece": 0.1642,
+            "macro_roc_auc": 0.8544,
+            "median_latency_seconds": 20.34,
+            "modality": "mri",
+            "primary_ece": 0.2267,
+            "primary_roc_auc": 0.7567,
+            "primary_sensitivity": 0.6429,
+            "primary_specificity": 0.625,
+            "primary_target": "disc_herniation",
+            "track_id": "mri_lumbar_spider",
+            "track_name": "Lumbar Spine MRI Degeneration"
+          }
+        },
+        {
+          "model_name": "gemini-4-neon",
+          "display_name": "Gemini 4 Neon (High)",
+          "family": "Google",
+          "category": "frontier_cloud",
+          "cases_total": 30,
+          "cases_valid": 30,
+          "protocol": {
+            "kind": "volumetric_keyframe"
+          },
+          "manifest_sha256": "2e088d5639b3c9e39c2530fc3137f9fb901be0f868a8a78ae924a5b2e2e0b8b8",
+          "metrics": {
+            "cases_attempted": 30,
+            "cases_failed": 0,
+            "cases_total": 30,
+            "cases_valid": 30,
+            "coverage": 1.0,
+            "macro_brier": 0.2288,
+            "macro_ece": 0.2323,
+            "macro_roc_auc": 0.7826,
+            "median_latency_seconds": 123.83,
+            "modality": "mri",
+            "primary_ece": 0.219,
+            "primary_roc_auc": 0.8973,
+            "primary_sensitivity": 0.9286,
+            "primary_specificity": 0.375,
+            "primary_target": "disc_herniation",
+            "track_id": "mri_lumbar_spider",
+            "track_name": "Lumbar Spine MRI Degeneration"
+          }
+        },
+        {
+          "model_name": "claude-opus-5-5",
+          "display_name": "Claude Opus 5.5 (High)",
+          "family": "Anthropic",
+          "category": "frontier_cloud",
+          "cases_total": 30,
+          "cases_valid": 30,
+          "protocol": {
+            "kind": "volumetric_keyframe"
+          },
+          "manifest_sha256": "2e088d5639b3c9e39c2530fc3137f9fb901be0f868a8a78ae924a5b2e2e0b8b8",
+          "metrics": {
+            "cases_attempted": 30,
+            "cases_failed": 0,
+            "cases_total": 30,
+            "cases_valid": 30,
+            "coverage": 1.0,
+            "macro_brier": 0.2324,
+            "macro_ece": 0.2244,
+            "macro_roc_auc": 0.7444,
+            "median_latency_seconds": 22.25,
+            "modality": "mri",
+            "primary_ece": 0.072,
+            "primary_roc_auc": 0.6295,
+            "primary_sensitivity": 0.7857,
+            "primary_specificity": 0.375,
+            "primary_target": "disc_herniation",
+            "track_id": "mri_lumbar_spider",
+            "track_name": "Lumbar Spine MRI Degeneration"
+          }
+        },
+        {
+          "model_name": "claude-fable-5-2",
+          "display_name": "Claude Fable 5.2 (High)",
+          "family": "Anthropic",
+          "category": "frontier_cloud",
+          "cases_total": 30,
+          "cases_valid": 30,
+          "protocol": {
+            "kind": "volumetric_keyframe"
+          },
+          "manifest_sha256": "2e088d5639b3c9e39c2530fc3137f9fb901be0f868a8a78ae924a5b2e2e0b8b8",
+          "metrics": {
+            "cases_attempted": 30,
+            "cases_failed": 0,
+            "cases_total": 30,
+            "cases_valid": 30,
+            "coverage": 1.0,
+            "macro_brier": 0.2274,
+            "macro_ece": 0.2012,
+            "macro_roc_auc": 0.7355,
+            "median_latency_seconds": 23.1,
+            "modality": "mri",
+            "primary_ece": 0.1477,
+            "primary_roc_auc": 0.6317,
+            "primary_sensitivity": 1.0,
+            "primary_specificity": 0.125,
+            "primary_target": "disc_herniation",
+            "track_id": "mri_lumbar_spider",
+            "track_name": "Lumbar Spine MRI Degeneration"
+          }
+        },
+        {
+          "model_name": "claude-sonnet-5-5",
+          "display_name": "Claude Sonnet 5.5 (High)",
+          "family": "Anthropic",
+          "category": "frontier_cloud",
+          "cases_total": 30,
+          "cases_valid": 30,
+          "protocol": {
+            "kind": "volumetric_keyframe"
+          },
+          "manifest_sha256": "2e088d5639b3c9e39c2530fc3137f9fb901be0f868a8a78ae924a5b2e2e0b8b8",
+          "metrics": {
+            "cases_attempted": 30,
+            "cases_failed": 0,
+            "cases_total": 30,
+            "cases_valid": 30,
+            "coverage": 1.0,
+            "macro_brier": 0.2605,
+            "macro_ece": 0.2375,
+            "macro_roc_auc": 0.6245,
+            "median_latency_seconds": 15.53,
+            "modality": "mri",
+            "primary_ece": 0.182,
+            "primary_roc_auc": 0.5223,
+            "primary_sensitivity": 0.8571,
+            "primary_specificity": 0.125,
+            "primary_target": "disc_herniation",
+            "track_id": "mri_lumbar_spider",
+            "track_name": "Lumbar Spine MRI Degeneration"
+          }
+        },
+        {
+          "model_name": "google/medgemma-2-26B-A4B-it",
+          "display_name": "MedGemma 2 26B MoE (Thinking)",
+          "family": "Google Health AI",
+          "category": "medical_open_weight",
+          "cases_total": 30,
+          "cases_valid": 30,
+          "protocol": {
+            "kind": "volumetric_keyframe"
+          },
+          "manifest_sha256": "2e088d5639b3c9e39c2530fc3137f9fb901be0f868a8a78ae924a5b2e2e0b8b8",
+          "metrics": {
+            "cases_attempted": 30,
+            "cases_failed": 0,
+            "cases_total": 30,
+            "cases_valid": 30,
+            "coverage": 1.0,
+            "macro_brier": 0.2738,
+            "macro_ece": 0.2458,
+            "macro_roc_auc": 0.6143,
+            "median_latency_seconds": 31.54,
+            "modality": "mri",
+            "primary_ece": 0.3967,
+            "primary_roc_auc": 0.5737,
+            "primary_sensitivity": 1.0,
+            "primary_specificity": 0.0,
+            "primary_target": "disc_herniation",
+            "track_id": "mri_lumbar_spider",
+            "track_name": "Lumbar Spine MRI Degeneration"
+          }
+        }
+      ]
+    },
+    {
+      "track": {
+        "id": "mri_knee_skm_tea",
+        "name": "Knee MRI Multi-Pathology",
+        "modality": "mri",
+        "dataset": "Stanford SKM-TEA 3T Knee MRI (test split)",
+        "license": "Stanford Research Use Agreement",
+        "provenance_url": "https://stanford.redivis.com/datasets/5r8z-achpw6q4f"
+      },
+      "entries": [
+        {
+          "model_name": "gpt-6.3-astra",
+          "display_name": "GPT-6.3 Astra (High)",
+          "family": "OpenAI",
+          "category": "frontier_cloud",
+          "cases_total": 36,
+          "cases_valid": 36,
+          "protocol": {
+            "kind": "skm_tea_multiplanar"
+          },
+          "manifest_sha256": "7cba2cb146d9ec16ea126b09cad4512de8512613812196a1439aa5d4381a66a3",
+          "metrics": {
+            "cases_attempted": 36,
+            "cases_failed": 0,
+            "cases_total": 36,
+            "cases_valid": 36,
+            "coverage": 1.0,
+            "macro_brier": 0.1577,
+            "macro_ece": 0.1404,
+            "macro_roc_auc": 0.8129,
+            "median_latency_seconds": 24.22,
+            "modality": "mri",
+            "primary_ece": 0.1997,
+            "primary_roc_auc": 0.6818,
+            "primary_sensitivity": 0.5455,
+            "primary_specificity": 0.5714,
+            "primary_target": "meniscal_tear",
+            "track_id": "mri_knee_skm_tea",
+            "track_name": "Knee MRI Multi-Pathology"
+          }
+        },
+        {
+          "model_name": "gpt-6.2-astra",
+          "display_name": "GPT-6.2 Astra (High)",
+          "family": "OpenAI",
+          "category": "frontier_cloud",
+          "cases_total": 36,
+          "cases_valid": 36,
+          "protocol": {
+            "kind": "skm_tea_multiplanar"
+          },
+          "manifest_sha256": "7cba2cb146d9ec16ea126b09cad4512de8512613812196a1439aa5d4381a66a3",
+          "metrics": {
+            "cases_attempted": 36,
+            "cases_failed": 0,
+            "cases_total": 36,
+            "cases_valid": 36,
+            "coverage": 1.0,
+            "macro_brier": 0.1838,
+            "macro_ece": 0.139,
+            "macro_roc_auc": 0.7858,
+            "median_latency_seconds": 14.95,
+            "modality": "mri",
+            "primary_ece": 0.1519,
+            "primary_roc_auc": 0.6218,
+            "primary_sensitivity": 0.6364,
+            "primary_specificity": 0.5,
+            "primary_target": "meniscal_tear",
+            "track_id": "mri_knee_skm_tea",
+            "track_name": "Knee MRI Multi-Pathology"
+          }
+        },
+        {
+          "model_name": "gpt-6.2-sol",
+          "display_name": "GPT-6.2 Sol (High)",
+          "family": "OpenAI",
+          "category": "frontier_cloud",
+          "cases_total": 36,
+          "cases_valid": 36,
+          "protocol": {
+            "kind": "skm_tea_multiplanar"
+          },
+          "manifest_sha256": "7cba2cb146d9ec16ea126b09cad4512de8512613812196a1439aa5d4381a66a3",
+          "metrics": {
+            "cases_attempted": 36,
+            "cases_failed": 0,
+            "cases_total": 36,
+            "cases_valid": 36,
+            "coverage": 1.0,
+            "macro_brier": 0.2532,
+            "macro_ece": 0.2403,
+            "macro_roc_auc": 0.7826,
+            "median_latency_seconds": 22.02,
+            "modality": "mri",
+            "primary_ece": 0.1153,
+            "primary_roc_auc": 0.7256,
+            "primary_sensitivity": 0.7273,
+            "primary_specificity": 0.6429,
+            "primary_target": "meniscal_tear",
+            "track_id": "mri_knee_skm_tea",
+            "track_name": "Knee MRI Multi-Pathology"
+          }
+        },
+        {
+          "model_name": "gemini-4-neon",
+          "display_name": "Gemini 4 Neon (High)",
+          "family": "Google",
+          "category": "frontier_cloud",
+          "cases_total": 36,
+          "cases_valid": 36,
+          "protocol": {
+            "kind": "skm_tea_multiplanar"
+          },
+          "manifest_sha256": "7cba2cb146d9ec16ea126b09cad4512de8512613812196a1439aa5d4381a66a3",
+          "metrics": {
+            "cases_attempted": 36,
+            "cases_failed": 0,
+            "cases_total": 36,
+            "cases_valid": 36,
+            "coverage": 1.0,
+            "macro_brier": 0.2334,
+            "macro_ece": 0.1981,
+            "macro_roc_auc": 0.6961,
+            "median_latency_seconds": 192.78,
+            "modality": "mri",
+            "primary_ece": 0.2467,
+            "primary_roc_auc": 0.4562,
+            "primary_sensitivity": 0.5909,
+            "primary_specificity": 0.5714,
+            "primary_target": "meniscal_tear",
+            "track_id": "mri_knee_skm_tea",
+            "track_name": "Knee MRI Multi-Pathology"
+          }
+        },
+        {
+          "model_name": "claude-fable-5-2",
+          "display_name": "Claude Fable 5.2 (High)",
+          "family": "Anthropic",
+          "category": "frontier_cloud",
+          "cases_total": 36,
+          "cases_valid": 36,
+          "protocol": {
+            "kind": "skm_tea_multiplanar"
+          },
+          "manifest_sha256": "7cba2cb146d9ec16ea126b09cad4512de8512613812196a1439aa5d4381a66a3",
+          "metrics": {
+            "cases_attempted": 36,
+            "cases_failed": 0,
+            "cases_total": 36,
+            "cases_valid": 36,
+            "coverage": 1.0,
+            "macro_brier": 0.2224,
+            "macro_ece": 0.1874,
+            "macro_roc_auc": 0.6849,
+            "median_latency_seconds": 25.76,
+            "modality": "mri",
+            "primary_ece": 0.1967,
+            "primary_roc_auc": 0.5373,
+            "primary_sensitivity": 0.6364,
+            "primary_specificity": 0.4286,
+            "primary_target": "meniscal_tear",
+            "track_id": "mri_knee_skm_tea",
+            "track_name": "Knee MRI Multi-Pathology"
+          }
+        },
+        {
+          "model_name": "claude-opus-5-5",
+          "display_name": "Claude Opus 5.5 (High)",
+          "family": "Anthropic",
+          "category": "frontier_cloud",
+          "cases_total": 36,
+          "cases_valid": 36,
+          "protocol": {
+            "kind": "skm_tea_multiplanar"
+          },
+          "manifest_sha256": "7cba2cb146d9ec16ea126b09cad4512de8512613812196a1439aa5d4381a66a3",
+          "metrics": {
+            "cases_attempted": 36,
+            "cases_failed": 0,
+            "cases_total": 36,
+            "cases_valid": 36,
+            "coverage": 1.0,
+            "macro_brier": 0.2283,
+            "macro_ece": 0.197,
+            "macro_roc_auc": 0.6674,
+            "median_latency_seconds": 23.37,
+            "modality": "mri",
+            "primary_ece": 0.2389,
+            "primary_roc_auc": 0.5487,
+            "primary_sensitivity": 0.1818,
+            "primary_specificity": 0.7857,
+            "primary_target": "meniscal_tear",
+            "track_id": "mri_knee_skm_tea",
+            "track_name": "Knee MRI Multi-Pathology"
+          }
+        },
+        {
+          "model_name": "claude-sonnet-5-5",
+          "display_name": "Claude Sonnet 5.5 (High)",
+          "family": "Anthropic",
+          "category": "frontier_cloud",
+          "cases_total": 36,
+          "cases_valid": 36,
+          "protocol": {
+            "kind": "skm_tea_multiplanar"
+          },
+          "manifest_sha256": "7cba2cb146d9ec16ea126b09cad4512de8512613812196a1439aa5d4381a66a3",
+          "metrics": {
+            "cases_attempted": 36,
+            "cases_failed": 0,
+            "cases_total": 36,
+            "cases_valid": 36,
+            "coverage": 1.0,
+            "macro_brier": 0.2415,
+            "macro_ece": 0.2019,
+            "macro_roc_auc": 0.6637,
+            "median_latency_seconds": 16.44,
+            "modality": "mri",
+            "primary_ece": 0.2986,
+            "primary_roc_auc": 0.5974,
+            "primary_sensitivity": 0.0,
+            "primary_specificity": 1.0,
+            "primary_target": "meniscal_tear",
+            "track_id": "mri_knee_skm_tea",
+            "track_name": "Knee MRI Multi-Pathology"
+          }
+        },
+        {
+          "model_name": "google/medgemma-2-26B-A4B-it",
+          "display_name": "MedGemma 2 26B MoE (Thinking)",
+          "family": "Google Health AI",
+          "category": "medical_open_weight",
+          "cases_total": 36,
+          "cases_valid": 36,
+          "protocol": {
+            "kind": "skm_tea_multiplanar"
+          },
+          "manifest_sha256": "7cba2cb146d9ec16ea126b09cad4512de8512613812196a1439aa5d4381a66a3",
+          "metrics": {
+            "cases_attempted": 36,
+            "cases_failed": 0,
+            "cases_total": 36,
+            "cases_valid": 36,
+            "coverage": 1.0,
+            "macro_brier": 0.268,
+            "macro_ece": 0.2627,
+            "macro_roc_auc": 0.6528,
+            "median_latency_seconds": 27.74,
+            "modality": "mri",
+            "primary_ece": 0.2847,
+            "primary_roc_auc": 0.6883,
+            "primary_sensitivity": 0.5455,
+            "primary_specificity": 0.7857,
+            "primary_target": "meniscal_tear",
+            "track_id": "mri_knee_skm_tea",
+            "track_name": "Knee MRI Multi-Pathology"
+          }
+        }
+      ]
+    },
+    {
+      "track": {
+        "id": "ct_chest_rate",
+        "name": "Chest CT Multi-Abnormality",
+        "modality": "ct",
+        "dataset": "CT-RATE valid_fixed (ibrahimhamamci/CT-RATE)",
+        "license": "CC-BY-NC-SA-4.0",
+        "provenance_url": "https://huggingface.co/datasets/ibrahimhamamci/CT-RATE"
+      },
+      "entries": [
+        {
+          "model_name": "gpt-6.2-astra",
+          "display_name": "GPT-6.2 Astra (High)",
+          "family": "OpenAI",
+          "category": "frontier_cloud",
+          "cases_total": 30,
+          "cases_valid": 30,
+          "protocol": {
+            "kind": "volumetric_keyframe"
+          },
+          "manifest_sha256": "d61fbe46359bb992f3242d358c5478e22b845057db597b878c4fdf41c7c78878",
+          "metrics": {
+            "cases_attempted": 30,
+            "cases_failed": 0,
+            "cases_total": 30,
+            "cases_valid": 30,
+            "coverage": 1.0,
+            "macro_brier": 0.1521,
+            "macro_ece": 0.147,
+            "macro_roc_auc": 0.8241,
+            "median_latency_seconds": 12.81,
+            "modality": "ct",
+            "primary_ece": 0.1367,
+            "primary_roc_auc": 0.9665,
+            "primary_sensitivity": 0.7857,
+            "primary_specificity": 0.9375,
+            "primary_target": "pleural_effusion",
+            "track_id": "ct_chest_rate",
+            "track_name": "Chest CT Multi-Abnormality"
+          }
+        },
+        {
+          "model_name": "gpt-6.2-sol",
+          "display_name": "GPT-6.2 Sol (High)",
+          "family": "OpenAI",
+          "category": "frontier_cloud",
+          "cases_total": 30,
+          "cases_valid": 30,
+          "protocol": {
+            "kind": "volumetric_keyframe"
+          },
+          "manifest_sha256": "d61fbe46359bb992f3242d358c5478e22b845057db597b878c4fdf41c7c78878",
+          "metrics": {
+            "cases_attempted": 30,
+            "cases_failed": 0,
+            "cases_total": 30,
+            "cases_valid": 30,
+            "coverage": 1.0,
+            "macro_brier": 0.1625,
+            "macro_ece": 0.1512,
+            "macro_roc_auc": 0.8212,
+            "median_latency_seconds": 21.38,
+            "modality": "ct",
+            "primary_ece": 0.1218,
+            "primary_roc_auc": 0.9554,
+            "primary_sensitivity": 0.7143,
+            "primary_specificity": 1.0,
+            "primary_target": "pleural_effusion",
+            "track_id": "ct_chest_rate",
+            "track_name": "Chest CT Multi-Abnormality"
+          }
+        },
+        {
+          "model_name": "gpt-6.3-astra",
+          "display_name": "GPT-6.3 Astra (High)",
+          "family": "OpenAI",
+          "category": "frontier_cloud",
+          "cases_total": 30,
+          "cases_valid": 30,
+          "protocol": {
+            "kind": "volumetric_keyframe"
+          },
+          "manifest_sha256": "d61fbe46359bb992f3242d358c5478e22b845057db597b878c4fdf41c7c78878",
+          "metrics": {
+            "cases_attempted": 30,
+            "cases_failed": 0,
+            "cases_total": 30,
+            "cases_valid": 30,
+            "coverage": 1.0,
+            "macro_brier": 0.14,
+            "macro_ece": 0.1512,
+            "macro_roc_auc": 0.8185,
+            "median_latency_seconds": 16.58,
+            "modality": "ct",
+            "primary_ece": 0.1153,
+            "primary_roc_auc": 0.9531,
+            "primary_sensitivity": 0.7857,
+            "primary_specificity": 0.9375,
+            "primary_target": "pleural_effusion",
+            "track_id": "ct_chest_rate",
+            "track_name": "Chest CT Multi-Abnormality"
+          }
+        },
+        {
+          "model_name": "gemini-4-neon",
+          "display_name": "Gemini 4 Neon (High)",
+          "family": "Google",
+          "category": "frontier_cloud",
+          "cases_total": 30,
+          "cases_valid": 30,
+          "protocol": {
+            "kind": "volumetric_keyframe"
+          },
+          "manifest_sha256": "d61fbe46359bb992f3242d358c5478e22b845057db597b878c4fdf41c7c78878",
+          "metrics": {
+            "cases_attempted": 30,
+            "cases_failed": 0,
+            "cases_total": 30,
+            "cases_valid": 30,
+            "coverage": 1.0,
+            "macro_brier": 0.1659,
+            "macro_ece": 0.163,
+            "macro_roc_auc": 0.7958,
+            "median_latency_seconds": 149.63,
+            "modality": "ct",
+            "primary_ece": 0.1267,
+            "primary_roc_auc": 0.9732,
+            "primary_sensitivity": 0.7143,
+            "primary_specificity": 1.0,
+            "primary_target": "pleural_effusion",
+            "track_id": "ct_chest_rate",
+            "track_name": "Chest CT Multi-Abnormality"
+          }
+        },
+        {
+          "model_name": "claude-fable-5-2",
+          "display_name": "Claude Fable 5.2 (High)",
+          "family": "Anthropic",
+          "category": "frontier_cloud",
+          "cases_total": 30,
+          "cases_valid": 30,
+          "protocol": {
+            "kind": "volumetric_keyframe"
+          },
+          "manifest_sha256": "d61fbe46359bb992f3242d358c5478e22b845057db597b878c4fdf41c7c78878",
+          "metrics": {
+            "cases_attempted": 30,
+            "cases_failed": 0,
+            "cases_total": 30,
+            "cases_valid": 30,
+            "coverage": 1.0,
+            "macro_brier": 0.1607,
+            "macro_ece": 0.1563,
+            "macro_roc_auc": 0.7698,
+            "median_latency_seconds": 26.09,
+            "modality": "ct",
+            "primary_ece": 0.1943,
+            "primary_roc_auc": 0.9866,
+            "primary_sensitivity": 0.5714,
+            "primary_specificity": 1.0,
+            "primary_target": "pleural_effusion",
+            "track_id": "ct_chest_rate",
+            "track_name": "Chest CT Multi-Abnormality"
+          }
+        },
+        {
+          "model_name": "claude-sonnet-5-5",
+          "display_name": "Claude Sonnet 5.5 (High)",
+          "family": "Anthropic",
+          "category": "frontier_cloud",
+          "cases_total": 30,
+          "cases_valid": 30,
+          "protocol": {
+            "kind": "volumetric_keyframe"
+          },
+          "manifest_sha256": "d61fbe46359bb992f3242d358c5478e22b845057db597b878c4fdf41c7c78878",
+          "metrics": {
+            "cases_attempted": 30,
+            "cases_failed": 0,
+            "cases_total": 30,
+            "cases_valid": 30,
+            "coverage": 1.0,
+            "macro_brier": 0.1649,
+            "macro_ece": 0.1576,
+            "macro_roc_auc": 0.7662,
+            "median_latency_seconds": 16.72,
+            "modality": "ct",
+            "primary_ece": 0.1487,
+            "primary_roc_auc": 0.9598,
+            "primary_sensitivity": 0.7143,
+            "primary_specificity": 1.0,
+            "primary_target": "pleural_effusion",
+            "track_id": "ct_chest_rate",
+            "track_name": "Chest CT Multi-Abnormality"
+          }
+        },
+        {
+          "model_name": "claude-opus-5-5",
+          "display_name": "Claude Opus 5.5 (High)",
+          "family": "Anthropic",
+          "category": "frontier_cloud",
+          "cases_total": 30,
+          "cases_valid": 30,
+          "protocol": {
+            "kind": "volumetric_keyframe"
+          },
+          "manifest_sha256": "d61fbe46359bb992f3242d358c5478e22b845057db597b878c4fdf41c7c78878",
+          "metrics": {
+            "cases_attempted": 30,
+            "cases_failed": 0,
+            "cases_total": 30,
+            "cases_valid": 30,
+            "coverage": 1.0,
+            "macro_brier": 0.1605,
+            "macro_ece": 0.1625,
+            "macro_roc_auc": 0.7586,
+            "median_latency_seconds": 22.31,
+            "modality": "ct",
+            "primary_ece": 0.136,
+            "primary_roc_auc": 0.9531,
+            "primary_sensitivity": 0.6429,
+            "primary_specificity": 1.0,
+            "primary_target": "pleural_effusion",
+            "track_id": "ct_chest_rate",
+            "track_name": "Chest CT Multi-Abnormality"
+          }
+        },
+        {
+          "model_name": "google/medgemma-2-26B-A4B-it",
+          "display_name": "MedGemma 2 26B MoE (Thinking)",
+          "family": "Google Health AI",
+          "category": "medical_open_weight",
+          "cases_total": 30,
+          "cases_valid": 30,
+          "protocol": {
+            "kind": "volumetric_keyframe"
+          },
+          "manifest_sha256": "d61fbe46359bb992f3242d358c5478e22b845057db597b878c4fdf41c7c78878",
+          "metrics": {
+            "cases_attempted": 30,
+            "cases_failed": 0,
+            "cases_total": 30,
+            "cases_valid": 30,
+            "coverage": 1.0,
+            "macro_brier": 0.3096,
+            "macro_ece": 0.3098,
+            "macro_roc_auc": 0.6195,
+            "median_latency_seconds": 33.0,
+            "modality": "ct",
+            "primary_ece": 0.3303,
+            "primary_roc_auc": 0.7835,
+            "primary_sensitivity": 1.0,
+            "primary_specificity": 0.3125,
+            "primary_target": "pleural_effusion",
+            "track_id": "ct_chest_rate",
+            "track_name": "Chest CT Multi-Abnormality"
+          }
+        }
+      ]
+    },
+    {
+      "track": {
+        "id": "ct_abdomen_merlin",
+        "name": "Abdominal CT Multi-Pathology",
+        "modality": "ct",
+        "dataset": "Stanford Merlin ED Abdominal CT (test split)",
+        "license": "Stanford Research Use Agreement",
+        "provenance_url": "https://doi.org/10.57761/jgnb-5m88"
+      },
+      "entries": [
+        {
+          "model_name": "gpt-6.3-astra",
+          "display_name": "GPT-6.3 Astra (High)",
+          "family": "OpenAI",
+          "category": "frontier_cloud",
+          "cases_total": 40,
+          "cases_valid": 40,
+          "protocol": {
+            "kind": "volumetric_keyframe"
+          },
+          "manifest_sha256": "07dbf432b0ee8ed60f01b44e2d32236d738c8addf294c62874ae31080563c544",
+          "metrics": {
+            "cases_attempted": 40,
+            "cases_failed": 0,
+            "cases_total": 40,
+            "cases_valid": 40,
+            "coverage": 1.0,
+            "macro_brier": 0.1807,
+            "macro_ece": 0.1977,
+            "macro_roc_auc": 0.9005,
+            "median_latency_seconds": 16.91,
+            "modality": "ct",
+            "primary_ece": 0.1957,
+            "primary_roc_auc": 0.925,
+            "primary_sensitivity": 0.6,
+            "primary_specificity": 1.0,
+            "primary_target": "ascites",
+            "track_id": "ct_abdomen_merlin",
+            "track_name": "Abdominal CT Multi-Pathology"
+          }
+        },
+        {
+          "model_name": "claude-fable-5-2",
+          "display_name": "Claude Fable 5.2 (High)",
+          "family": "Anthropic",
+          "category": "frontier_cloud",
+          "cases_total": 40,
+          "cases_valid": 40,
+          "protocol": {
+            "kind": "volumetric_keyframe"
+          },
+          "manifest_sha256": "07dbf432b0ee8ed60f01b44e2d32236d738c8addf294c62874ae31080563c544",
+          "metrics": {
+            "cases_attempted": 40,
+            "cases_failed": 0,
+            "cases_total": 40,
+            "cases_valid": 40,
+            "coverage": 1.0,
+            "macro_brier": 0.1801,
+            "macro_ece": 0.2286,
+            "macro_roc_auc": 0.8891,
+            "median_latency_seconds": 40.25,
+            "modality": "ct",
+            "primary_ece": 0.2333,
+            "primary_roc_auc": 1.0,
+            "primary_sensitivity": 0.6,
+            "primary_specificity": 1.0,
+            "primary_target": "ascites",
+            "track_id": "ct_abdomen_merlin",
+            "track_name": "Abdominal CT Multi-Pathology"
+          }
+        },
+        {
+          "model_name": "gpt-6.2-astra",
+          "display_name": "GPT-6.2 Astra (High)",
+          "family": "OpenAI",
+          "category": "frontier_cloud",
+          "cases_total": 40,
+          "cases_valid": 40,
+          "protocol": {
+            "kind": "volumetric_keyframe"
+          },
+          "manifest_sha256": "07dbf432b0ee8ed60f01b44e2d32236d738c8addf294c62874ae31080563c544",
+          "metrics": {
+            "cases_attempted": 40,
+            "cases_failed": 0,
+            "cases_total": 40,
+            "cases_valid": 40,
+            "coverage": 1.0,
+            "macro_brier": 0.1911,
+            "macro_ece": 0.2005,
+            "macro_roc_auc": 0.8298,
+            "median_latency_seconds": 12.83,
+            "modality": "ct",
+            "primary_ece": 0.1985,
+            "primary_roc_auc": 0.8562,
+            "primary_sensitivity": 0.7,
+            "primary_specificity": 0.875,
+            "primary_target": "ascites",
+            "track_id": "ct_abdomen_merlin",
+            "track_name": "Abdominal CT Multi-Pathology"
+          }
+        },
+        {
+          "model_name": "claude-opus-5-5",
+          "display_name": "Claude Opus 5.5 (High)",
+          "family": "Anthropic",
+          "category": "frontier_cloud",
+          "cases_total": 40,
+          "cases_valid": 40,
+          "protocol": {
+            "kind": "volumetric_keyframe"
+          },
+          "manifest_sha256": "07dbf432b0ee8ed60f01b44e2d32236d738c8addf294c62874ae31080563c544",
+          "metrics": {
+            "cases_attempted": 40,
+            "cases_failed": 0,
+            "cases_total": 40,
+            "cases_valid": 40,
+            "coverage": 1.0,
+            "macro_brier": 0.241,
+            "macro_ece": 0.2509,
+            "macro_roc_auc": 0.8249,
+            "median_latency_seconds": 27.51,
+            "modality": "ct",
+            "primary_ece": 0.2144,
+            "primary_roc_auc": 0.925,
+            "primary_sensitivity": 0.5,
+            "primary_specificity": 1.0,
+            "primary_target": "ascites",
+            "track_id": "ct_abdomen_merlin",
+            "track_name": "Abdominal CT Multi-Pathology"
+          }
+        },
+        {
+          "model_name": "gpt-6.2-sol",
+          "display_name": "GPT-6.2 Sol (High)",
+          "family": "OpenAI",
+          "category": "frontier_cloud",
+          "cases_total": 40,
+          "cases_valid": 40,
+          "protocol": {
+            "kind": "volumetric_keyframe"
+          },
+          "manifest_sha256": "07dbf432b0ee8ed60f01b44e2d32236d738c8addf294c62874ae31080563c544",
+          "metrics": {
+            "cases_attempted": 40,
+            "cases_failed": 0,
+            "cases_total": 40,
+            "cases_valid": 40,
+            "coverage": 1.0,
+            "macro_brier": 0.1869,
+            "macro_ece": 0.2016,
+            "macro_roc_auc": 0.8238,
+            "median_latency_seconds": 21.3,
+            "modality": "ct",
+            "primary_ece": 0.1623,
+            "primary_roc_auc": 0.9437,
+            "primary_sensitivity": 0.7,
+            "primary_specificity": 1.0,
+            "primary_target": "ascites",
+            "track_id": "ct_abdomen_merlin",
+            "track_name": "Abdominal CT Multi-Pathology"
+          }
+        },
+        {
+          "model_name": "claude-sonnet-5-5",
+          "display_name": "Claude Sonnet 5.5 (High)",
+          "family": "Anthropic",
+          "category": "frontier_cloud",
+          "cases_total": 40,
+          "cases_valid": 40,
+          "protocol": {
+            "kind": "volumetric_keyframe"
+          },
+          "manifest_sha256": "07dbf432b0ee8ed60f01b44e2d32236d738c8addf294c62874ae31080563c544",
+          "metrics": {
+            "cases_attempted": 40,
+            "cases_failed": 0,
+            "cases_total": 40,
+            "cases_valid": 40,
+            "coverage": 1.0,
+            "macro_brier": 0.2733,
+            "macro_ece": 0.293,
+            "macro_roc_auc": 0.7962,
+            "median_latency_seconds": 18.01,
+            "modality": "ct",
+            "primary_ece": 0.2656,
+            "primary_roc_auc": 0.9938,
+            "primary_sensitivity": 0.5,
+            "primary_specificity": 1.0,
+            "primary_target": "ascites",
+            "track_id": "ct_abdomen_merlin",
+            "track_name": "Abdominal CT Multi-Pathology"
+          }
+        },
+        {
+          "model_name": "gemini-4-neon",
+          "display_name": "Gemini 4 Neon (High)",
+          "family": "Google",
+          "category": "frontier_cloud",
+          "cases_total": 40,
+          "cases_valid": 40,
+          "protocol": {
+            "kind": "volumetric_keyframe"
+          },
+          "manifest_sha256": "07dbf432b0ee8ed60f01b44e2d32236d738c8addf294c62874ae31080563c544",
+          "metrics": {
+            "cases_attempted": 40,
+            "cases_failed": 0,
+            "cases_total": 40,
+            "cases_valid": 40,
+            "coverage": 1.0,
+            "macro_brier": 0.1613,
+            "macro_ece": 0.1705,
+            "macro_roc_auc": 0.7923,
+            "median_latency_seconds": 158.18,
+            "modality": "ct",
+            "primary_ece": 0.215,
+            "primary_roc_auc": 0.9062,
+            "primary_sensitivity": 0.6,
+            "primary_specificity": 1.0,
+            "primary_target": "ascites",
+            "track_id": "ct_abdomen_merlin",
+            "track_name": "Abdominal CT Multi-Pathology"
+          }
+        },
+        {
+          "model_name": "google/medgemma-2-26B-A4B-it",
+          "display_name": "MedGemma 2 26B MoE (Thinking)",
+          "family": "Google Health AI",
+          "category": "medical_open_weight",
+          "cases_total": 40,
+          "cases_valid": 40,
+          "protocol": {
+            "kind": "volumetric_keyframe"
+          },
+          "manifest_sha256": "07dbf432b0ee8ed60f01b44e2d32236d738c8addf294c62874ae31080563c544",
+          "metrics": {
+            "cases_attempted": 40,
+            "cases_failed": 0,
+            "cases_total": 40,
+            "cases_valid": 40,
+            "coverage": 1.0,
+            "macro_brier": 0.3454,
+            "macro_ece": 0.3341,
+            "macro_roc_auc": 0.5696,
+            "median_latency_seconds": 30.54,
+            "modality": "ct",
+            "primary_ece": 0.2806,
+            "primary_roc_auc": 0.75,
+            "primary_sensitivity": 1.0,
+            "primary_specificity": 0.25,
+            "primary_target": "ascites",
+            "track_id": "ct_abdomen_merlin",
+            "track_name": "Abdominal CT Multi-Pathology"
+          }
+        }
+      ]
+    },
+    {
+      "track": {
+        "id": "dictation_real_voice",
+        "name": "Real radiologist voice",
+        "modality": "audio",
+        "dataset": "42 de-identified MSK dictations (3.8 hours)",
+        "license": "Private audio",
+        "provenance_url": "https://radaibench.org/#methodology"
+      },
+      "entries": [
+        {
+          "model_name": "gemini-4-neon",
+          "display_name": "Gemini 4 Neon (Audio)",
+          "family": "Google",
+          "category": "frontier_cloud",
+          "cases_total": 42,
+          "cases_valid": 42,
+          "protocol": {
+            "kind": "audio_real_clinician_file"
+          },
+          "manifest_sha256": "dictation_real_voice_v1",
+          "metrics": {
+            "cases_total": 42,
+            "cases_valid": 42,
+            "clinical_errors_per_100_tokens": 13.54,
+            "clinical_errors_total": 86,
+            "median_latency_seconds": 30.02,
+            "modality": "audio",
+            "msk_term_recall": 0.9852,
+            "silence_hallucinations_total": 15,
+            "track_id": "dictation_real_voice",
+            "track_name": "Real-Clinician Radiology Dictation (File Mode)",
+            "wer": 0.0882
+          }
+        },
+        {
+          "model_name": "universal-3-pro (medical-v1)",
+          "display_name": "AssemblyAI Universal-3 Pro Medical",
+          "family": "AssemblyAI",
+          "category": "frontier_cloud",
+          "cases_total": 42,
+          "cases_valid": 42,
+          "protocol": {
+            "kind": "audio_real_clinician_file"
+          },
+          "manifest_sha256": "dictation_real_voice_v1",
+          "metrics": {
+            "cases_total": 42,
+            "cases_valid": 42,
+            "clinical_errors_per_100_tokens": 13.7,
+            "clinical_errors_total": 87,
+            "median_latency_seconds": 10.04,
+            "modality": "audio",
+            "msk_term_recall": 0.9523,
+            "silence_hallucinations_total": 15,
+            "track_id": "dictation_real_voice",
+            "track_name": "Real-Clinician Radiology Dictation (File Mode)",
+            "wer": 0.0988
+          }
+        },
+        {
+          "model_name": "gemini-transcribe-1",
+          "display_name": "Gemini Transcribe 1",
+          "family": "Google",
+          "category": "frontier_cloud",
+          "cases_total": 42,
+          "cases_valid": 42,
+          "protocol": {
+            "kind": "audio_real_clinician_file"
+          },
+          "manifest_sha256": "dictation_real_voice_v1",
+          "metrics": {
+            "cases_total": 42,
+            "cases_valid": 42,
+            "clinical_errors_per_100_tokens": 15.43,
+            "clinical_errors_total": 98,
+            "median_latency_seconds": 9.98,
+            "modality": "audio",
+            "msk_term_recall": 0.9618,
+            "silence_hallucinations_total": 10,
+            "track_id": "dictation_real_voice",
+            "track_name": "Real-Clinician Radiology Dictation (File Mode)",
+            "wer": 0.107
+          }
+        },
+        {
+          "model_name": "gpt-transcribe",
+          "display_name": "OpenAI GPT Transcribe",
+          "family": "OpenAI",
+          "category": "frontier_cloud",
+          "cases_total": 42,
+          "cases_valid": 42,
+          "protocol": {
+            "kind": "audio_real_clinician_file"
+          },
+          "manifest_sha256": "dictation_real_voice_v1",
+          "metrics": {
+            "cases_total": 42,
+            "cases_valid": 42,
+            "clinical_errors_per_100_tokens": 17.32,
+            "clinical_errors_total": 110,
+            "median_latency_seconds": 5.67,
+            "modality": "audio",
+            "msk_term_recall": 0.9385,
+            "silence_hallucinations_total": 11,
+            "track_id": "dictation_real_voice",
+            "track_name": "Real-Clinician Radiology Dictation (File Mode)",
+            "wer": 0.1147
+          }
+        },
+        {
+          "model_name": "google/medasr",
+          "display_name": "Google MedASR (105M)",
+          "family": "Google Health AI",
+          "category": "medical_open_weight",
+          "cases_total": 42,
+          "cases_valid": 42,
+          "protocol": {
+            "kind": "audio_real_clinician_file"
+          },
+          "manifest_sha256": "dictation_real_voice_v1",
+          "metrics": {
+            "cases_total": 42,
+            "cases_valid": 42,
+            "clinical_errors_per_100_tokens": 18.58,
+            "clinical_errors_total": 118,
+            "median_latency_seconds": 0.6,
+            "modality": "audio",
+            "msk_term_recall": 0.9374,
+            "silence_hallucinations_total": 33,
+            "track_id": "dictation_real_voice",
+            "track_name": "Real-Clinician Radiology Dictation (File Mode)",
+            "wer": 0.1514
+          }
+        },
+        {
+          "model_name": "whisper-large-v3-turbo",
+          "display_name": "Groq Whisper Large v3 Turbo",
+          "family": "Groq",
+          "category": "frontier_cloud",
+          "cases_total": 42,
+          "cases_valid": 42,
+          "protocol": {
+            "kind": "audio_real_clinician_file"
+          },
+          "manifest_sha256": "dictation_real_voice_v1",
+          "metrics": {
+            "cases_total": 42,
+            "cases_valid": 42,
+            "clinical_errors_per_100_tokens": 22.05,
+            "clinical_errors_total": 140,
+            "median_latency_seconds": 1.14,
+            "modality": "audio",
+            "msk_term_recall": 0.6978,
+            "silence_hallucinations_total": 39,
+            "track_id": "dictation_real_voice",
+            "track_name": "Real-Clinician Radiology Dictation (File Mode)",
+            "wer": 0.2217
+          }
+        },
+        {
+          "model_name": "nova-3-medical",
+          "display_name": "Deepgram Nova-3 Medical",
+          "family": "Deepgram",
+          "category": "frontier_cloud",
+          "cases_total": 42,
+          "cases_valid": 42,
+          "protocol": {
+            "kind": "audio_real_clinician_file"
+          },
+          "manifest_sha256": "dictation_real_voice_v1",
+          "metrics": {
+            "cases_total": 42,
+            "cases_valid": 42,
+            "clinical_errors_per_100_tokens": 22.52,
+            "clinical_errors_total": 143,
+            "median_latency_seconds": 2.55,
+            "modality": "audio",
+            "msk_term_recall": 0.8812,
+            "silence_hallucinations_total": 27,
+            "track_id": "dictation_real_voice",
+            "track_name": "Real-Clinician Radiology Dictation (File Mode)",
+            "wer": 0.1386
+          }
+        }
+      ]
+    },
+    {
+      "track": {
+        "id": "dictation_rad_v2",
+        "name": "Synthetic multi-accent dictation",
+        "modality": "audio",
+        "dataset": "120 reports (ElevenLabs AU/NZ/UK/US)",
+        "license": "CC-BY-4.0",
+        "provenance_url": "https://radaibench.org/#methodology"
+      },
+      "entries": [
+        {
+          "model_name": "gemini-4-neon",
+          "display_name": "Gemini 4 Neon (Audio)",
+          "family": "Google",
+          "category": "frontier_cloud",
+          "cases_total": 120,
+          "cases_valid": 120,
+          "protocol": {
+            "kind": "audio_synthetic_v2"
+          },
+          "manifest_sha256": "dictation_rad_v2",
+          "metrics": {
+            "cases_total": 120,
+            "cases_valid": 120,
+            "clinical_errors_per_100_tokens": 0.61,
+            "clinical_errors_total": 18,
+            "median_latency_seconds": 32.55,
+            "modality": "audio",
+            "msk_term_recall": 0.9964,
+            "silence_hallucinations_total": 2,
+            "track_id": "dictation_rad_v2",
+            "track_name": "Radiology Dictation Clinical Accuracy",
+            "wer": 0.0042
+          }
+        },
+        {
+          "model_name": "gemini-transcribe-1",
+          "display_name": "Gemini Transcribe 1",
+          "family": "Google",
+          "category": "frontier_cloud",
+          "cases_total": 120,
+          "cases_valid": 120,
+          "protocol": {
+            "kind": "audio_synthetic_v2"
+          },
+          "manifest_sha256": "dictation_rad_v2",
+          "metrics": {
+            "cases_total": 120,
+            "cases_valid": 120,
+            "clinical_errors_per_100_tokens": 1.11,
+            "clinical_errors_total": 33,
+            "median_latency_seconds": 6.08,
+            "modality": "audio",
+            "msk_term_recall": 0.9862,
+            "silence_hallucinations_total": 2,
+            "track_id": "dictation_rad_v2",
+            "track_name": "Radiology Dictation Clinical Accuracy",
+            "wer": 0.0078
+          }
+        },
+        {
+          "model_name": "gpt-transcribe",
+          "display_name": "OpenAI GPT Transcribe",
+          "family": "OpenAI",
+          "category": "frontier_cloud",
+          "cases_total": 120,
+          "cases_valid": 120,
+          "protocol": {
+            "kind": "audio_synthetic_v2"
+          },
+          "manifest_sha256": "dictation_rad_v2",
+          "metrics": {
+            "cases_total": 120,
+            "cases_valid": 120,
+            "clinical_errors_per_100_tokens": 1.38,
+            "clinical_errors_total": 41,
+            "median_latency_seconds": 4.76,
+            "modality": "audio",
+            "msk_term_recall": 0.971,
+            "silence_hallucinations_total": 4,
+            "track_id": "dictation_rad_v2",
+            "track_name": "Radiology Dictation Clinical Accuracy",
+            "wer": 0.013
+          }
+        },
+        {
+          "model_name": "universal-3-pro (medical-v1)",
+          "display_name": "AssemblyAI Universal-3 Pro Medical",
+          "family": "AssemblyAI",
+          "category": "frontier_cloud",
+          "cases_total": 120,
+          "cases_valid": 120,
+          "protocol": {
+            "kind": "audio_synthetic_v2"
+          },
+          "manifest_sha256": "dictation_rad_v2",
+          "metrics": {
+            "cases_total": 120,
+            "cases_valid": 120,
+            "clinical_errors_per_100_tokens": 2.36,
+            "clinical_errors_total": 70,
+            "median_latency_seconds": 10.32,
+            "modality": "audio",
+            "msk_term_recall": 0.9755,
+            "silence_hallucinations_total": 7,
+            "track_id": "dictation_rad_v2",
+            "track_name": "Radiology Dictation Clinical Accuracy",
+            "wer": 0.018
+          }
+        },
+        {
+          "model_name": "google/medasr",
+          "display_name": "Google MedASR (105M)",
+          "family": "Google Health AI",
+          "category": "medical_open_weight",
+          "cases_total": 120,
+          "cases_valid": 120,
+          "protocol": {
+            "kind": "audio_synthetic_v2"
+          },
+          "manifest_sha256": "dictation_rad_v2",
+          "metrics": {
+            "cases_total": 120,
+            "cases_valid": 120,
+            "clinical_errors_per_100_tokens": 6.58,
+            "clinical_errors_total": 195,
+            "median_latency_seconds": 0.21,
+            "modality": "audio",
+            "msk_term_recall": 0.893,
+            "silence_hallucinations_total": 1,
+            "track_id": "dictation_rad_v2",
+            "track_name": "Radiology Dictation Clinical Accuracy",
+            "wer": 0.0606
+          }
+        },
+        {
+          "model_name": "nova-3-medical",
+          "display_name": "Deepgram Nova-3 Medical",
+          "family": "Deepgram",
+          "category": "frontier_cloud",
+          "cases_total": 120,
+          "cases_valid": 120,
+          "protocol": {
+            "kind": "audio_synthetic_v2"
+          },
+          "manifest_sha256": "dictation_rad_v2",
+          "metrics": {
+            "cases_total": 120,
+            "cases_valid": 120,
+            "clinical_errors_per_100_tokens": 6.82,
+            "clinical_errors_total": 202,
+            "median_latency_seconds": 22.17,
+            "modality": "audio",
+            "msk_term_recall": 0.9291,
+            "silence_hallucinations_total": 8,
+            "track_id": "dictation_rad_v2",
+            "track_name": "Radiology Dictation Clinical Accuracy",
+            "wer": 0.0391
+          }
+        },
+        {
+          "model_name": "whisper-large-v3-turbo",
+          "display_name": "Groq Whisper Large v3 Turbo",
+          "family": "Groq",
+          "category": "frontier_cloud",
+          "cases_total": 120,
+          "cases_valid": 120,
+          "protocol": {
+            "kind": "audio_synthetic_v2"
+          },
+          "manifest_sha256": "dictation_rad_v2",
+          "metrics": {
+            "cases_total": 120,
+            "cases_valid": 120,
+            "clinical_errors_per_100_tokens": 7.62,
+            "clinical_errors_total": 226,
+            "median_latency_seconds": 9.05,
+            "modality": "audio",
+            "msk_term_recall": 0.8651,
+            "silence_hallucinations_total": 8,
+            "track_id": "dictation_rad_v2",
+            "track_name": "Radiology Dictation Clinical Accuracy",
+            "wer": 0.059
+          }
+        }
+      ]
+    }
+  ]
+}

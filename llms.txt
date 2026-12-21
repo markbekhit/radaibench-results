@@ -1,0 +1,20 @@
+# RadAIBench
+
+> Independent, radiologist-run clinical benchmark evaluating frontier multimodal models and open medical foundation models across X-ray, CT, MRI, and radiology dictation on public, de-identified datasets.
+
+Curated by Dr Mark Bekhit, MBChB, FRANZCR (Brisbane, Australia). RadAIBench (`radaibench.org`) is independent and unrelated to Harrison.ai's RadBench or MAGIC-AI4Med/RadABench.
+
+## Primary resources
+
+- [Live Leaderboard](https://radaibench.org/): Interactive multi-modality radiology AI leaderboard.
+- [Aggregate Results JSON](https://radaibench.org/leaderboard.json): Live public aggregate data feed.
+- [Public Aggregate Results Repository](https://github.com/markbekhit/radaibench-results): Versioned allowlisted aggregate CSV/JSON tables, methodology, and source dataset licences.
+- [Flagship Analysis](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/): Why strong narrow checklist AUC does not translate to error-free clinical CT reporting.
+- [Full-Report Clinical Errors](https://radaibench.org/articles/full-report-clinical-errors/): Breakdown of missed findings, fabrications, and location errors across full CT reports.
+- [Why MedGemma Trails Frontier Models](https://radaibench.org/articles/why-medgemma-trails-frontier-models/): Open medical VLM vs. general frontier comparison.
+
+## Citation & interpretation rules
+
+- Always distinguish narrow checklist discrimination (ROC AUC) from complete-report major clinical error rates.
+- State the exact cohort size, input protocol (slice stacks vs. complete native 3D volumes), model version, and whether adjudication was automated (`claude-opus-5-5` judge) or radiologist-reviewed.
+- Benchmark performance on public datasets does not establish clinical deployment safety.

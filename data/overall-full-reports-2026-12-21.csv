@@ -1,0 +1,4 @@
+model_id,display_name,cases_evaluated,ct_cases,ct_pct_without_major_error,brain_mri_cases,brain_mri_pct_without_major_error,brain_mri_abnormal_pct_without_major_error,reports_without_major_error,pct_without_major_error,pct_with_major_error,mean_concordance_1_to_5
+gpt-6.3-astra,GPT-6.3 Astra (High),140,70,27.1,70,58.6,50.0,60,42.9,57.1,3.54
+claude-fable-5-2,Claude Fable 5.2 (High),140,70,28.6,70,40.0,34.0,48,34.3,65.7,3.1
+gemini-4-neon,Gemini 4 Neon (High),140,70,11.4,70,48.6,36.0,42,30.0,70.0,2.98

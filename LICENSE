@@ -1,0 +1,12 @@
+Creative Commons Attribution 4.0 International (CC-BY-4.0)
+
+Copyright (c) 2026 Dr Mark Bekhit (RadAIBench, https://radaibench.org/)
+
+This licence applies exclusively to the aggregate benchmark tables, summary JSON/CSV files,
+and methodology documentation authored by RadAIBench in this repository.
+
+No upstream medical images, clinical reports, patient identifiers, or private audio recordings
+are included in this repository. Each upstream benchmark dataset remains governed by its own
+independent licence as documented in DATA_LICENCES.md.
+
+Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode

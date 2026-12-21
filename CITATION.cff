@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you cite RadAIBench aggregate results or methodology, please cite this specific release version."
+title: "RadAIBench: Independent Multi-Modality Radiology AI Benchmark (Public Aggregate Results)"
+version: "2026.12.21"
+date-released: 2026-12-21
+url: "https://radaibench.org/"
+repository-code: "https://github.com/markbekhit/radaibench-results"
+license: CC-BY-4.0
+authors:
+  - family-names: "Bekhit"
+    given-names: "Mark"
+    affiliation: "Independent Musculoskeletal Radiologist (FRANZCR), Brisbane, Australia"
+keywords:
+  - radiology AI benchmark
+  - medical vision-language models
+  - clinical report generation
+  - CT MRI X-ray evaluation
+  - medical speech recognition

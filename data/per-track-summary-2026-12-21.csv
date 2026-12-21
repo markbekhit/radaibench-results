@@ -1,0 +1,63 @@
+track_id,track_name,modality,model_name,display_name,family,cases_total,macro_roc_auc,macro_ece,macro_brier,coverage,wer,clinical_error_rate
+xray_msk_fracture,MSK X-ray Fracture,xray,gpt-6.2-astra,GPT-6.2 Astra (High),OpenAI,100,0.9518,0.0853,0.1031,0.99,,
+xray_msk_fracture,MSK X-ray Fracture,xray,claude-opus-5-5,Claude Opus 5.5 (High),Anthropic,100,0.9492,0.1044,0.105,1.0,,
+xray_msk_fracture,MSK X-ray Fracture,xray,claude-fable-5-2,Claude Fable 5.2 (High),Anthropic,100,0.9402,0.1513,0.1181,1.0,,
+xray_msk_fracture,MSK X-ray Fracture,xray,gpt-6.3-astra,GPT-6.3 Astra (High),OpenAI,100,0.9342,0.1063,0.1253,0.99,,
+xray_msk_fracture,MSK X-ray Fracture,xray,gpt-6.2-sol,GPT-6.2 Sol (High),OpenAI,100,0.9318,0.0677,0.1092,0.99,,
+xray_msk_fracture,MSK X-ray Fracture,xray,gemini-4-neon,Gemini 4 Neon (High),Google,100,0.9218,0.06,0.1091,0.98,,
+xray_msk_fracture,MSK X-ray Fracture,xray,claude-sonnet-5-5,Claude Sonnet 5.5 (High),Anthropic,100,0.8998,0.0755,0.1335,1.0,,
+xray_msk_fracture,MSK X-ray Fracture,xray,google/medgemma-2-26B-A4B-it,MedGemma 2 26B MoE (Thinking),Google Health AI,100,0.7892,0.2213,0.2404,1.0,,
+xray_chest_multi,Chest X-ray Multi-Pathology,xray,gpt-6.2-astra,GPT-6.2 Astra (High),OpenAI,120,0.8629,0.2004,0.1938,1.0,,
+xray_chest_multi,Chest X-ray Multi-Pathology,xray,gpt-6.3-astra,GPT-6.3 Astra (High),OpenAI,120,0.8601,0.1756,0.1762,1.0,,
+xray_chest_multi,Chest X-ray Multi-Pathology,xray,gpt-6.2-sol,GPT-6.2 Sol (High),OpenAI,120,0.8418,0.2062,0.1977,1.0,,
+xray_chest_multi,Chest X-ray Multi-Pathology,xray,gemini-4-neon,Gemini 4 Neon (High),Google,120,0.7792,0.1667,0.1875,1.0,,
+xray_chest_multi,Chest X-ray Multi-Pathology,xray,claude-sonnet-5-5,Claude Sonnet 5.5 (High),Anthropic,120,0.7589,0.1748,0.1924,1.0,,
+xray_chest_multi,Chest X-ray Multi-Pathology,xray,claude-fable-5-2,Claude Fable 5.2 (High),Anthropic,120,0.75,0.1517,0.1872,1.0,,
+xray_chest_multi,Chest X-ray Multi-Pathology,xray,claude-opus-5-5,Claude Opus 5.5 (High),Anthropic,120,0.7422,0.1704,0.1937,1.0,,
+xray_chest_multi,Chest X-ray Multi-Pathology,xray,google/medgemma-2-26B-A4B-it,MedGemma 2 26B MoE (Thinking),Google Health AI,120,0.7133,0.1829,0.2006,1.0,,
+mri_lumbar_spider,Lumbar Spine MRI Degeneration,mri,gpt-6.3-astra,GPT-6.3 Astra (High),OpenAI,30,0.8774,0.1378,0.1431,1.0,,
+mri_lumbar_spider,Lumbar Spine MRI Degeneration,mri,gpt-6.2-astra,GPT-6.2 Astra (High),OpenAI,30,0.855,0.1774,0.1621,1.0,,
+mri_lumbar_spider,Lumbar Spine MRI Degeneration,mri,gpt-6.2-sol,GPT-6.2 Sol (High),OpenAI,30,0.8544,0.1642,0.1466,1.0,,
+mri_lumbar_spider,Lumbar Spine MRI Degeneration,mri,gemini-4-neon,Gemini 4 Neon (High),Google,30,0.7826,0.2323,0.2288,1.0,,
+mri_lumbar_spider,Lumbar Spine MRI Degeneration,mri,claude-opus-5-5,Claude Opus 5.5 (High),Anthropic,30,0.7444,0.2244,0.2324,1.0,,
+mri_lumbar_spider,Lumbar Spine MRI Degeneration,mri,claude-fable-5-2,Claude Fable 5.2 (High),Anthropic,30,0.7355,0.2012,0.2274,1.0,,
+mri_lumbar_spider,Lumbar Spine MRI Degeneration,mri,claude-sonnet-5-5,Claude Sonnet 5.5 (High),Anthropic,30,0.6245,0.2375,0.2605,1.0,,
+mri_lumbar_spider,Lumbar Spine MRI Degeneration,mri,google/medgemma-2-26B-A4B-it,MedGemma 2 26B MoE (Thinking),Google Health AI,30,0.6143,0.2458,0.2738,1.0,,
+mri_knee_skm_tea,Knee MRI Multi-Pathology,mri,gpt-6.3-astra,GPT-6.3 Astra (High),OpenAI,36,0.8129,0.1404,0.1577,1.0,,
+mri_knee_skm_tea,Knee MRI Multi-Pathology,mri,gpt-6.2-astra,GPT-6.2 Astra (High),OpenAI,36,0.7858,0.139,0.1838,1.0,,
+mri_knee_skm_tea,Knee MRI Multi-Pathology,mri,gpt-6.2-sol,GPT-6.2 Sol (High),OpenAI,36,0.7826,0.2403,0.2532,1.0,,
+mri_knee_skm_tea,Knee MRI Multi-Pathology,mri,gemini-4-neon,Gemini 4 Neon (High),Google,36,0.6961,0.1981,0.2334,1.0,,
+mri_knee_skm_tea,Knee MRI Multi-Pathology,mri,claude-fable-5-2,Claude Fable 5.2 (High),Anthropic,36,0.6849,0.1874,0.2224,1.0,,
+mri_knee_skm_tea,Knee MRI Multi-Pathology,mri,claude-opus-5-5,Claude Opus 5.5 (High),Anthropic,36,0.6674,0.197,0.2283,1.0,,
+mri_knee_skm_tea,Knee MRI Multi-Pathology,mri,claude-sonnet-5-5,Claude Sonnet 5.5 (High),Anthropic,36,0.6637,0.2019,0.2415,1.0,,
+mri_knee_skm_tea,Knee MRI Multi-Pathology,mri,google/medgemma-2-26B-A4B-it,MedGemma 2 26B MoE (Thinking),Google Health AI,36,0.6528,0.2627,0.268,1.0,,
+ct_chest_rate,Chest CT Multi-Abnormality,ct,gpt-6.2-astra,GPT-6.2 Astra (High),OpenAI,30,0.8241,0.147,0.1521,1.0,,
+ct_chest_rate,Chest CT Multi-Abnormality,ct,gpt-6.2-sol,GPT-6.2 Sol (High),OpenAI,30,0.8212,0.1512,0.1625,1.0,,
+ct_chest_rate,Chest CT Multi-Abnormality,ct,gpt-6.3-astra,GPT-6.3 Astra (High),OpenAI,30,0.8185,0.1512,0.14,1.0,,
+ct_chest_rate,Chest CT Multi-Abnormality,ct,gemini-4-neon,Gemini 4 Neon (High),Google,30,0.7958,0.163,0.1659,1.0,,
+ct_chest_rate,Chest CT Multi-Abnormality,ct,claude-fable-5-2,Claude Fable 5.2 (High),Anthropic,30,0.7698,0.1563,0.1607,1.0,,
+ct_chest_rate,Chest CT Multi-Abnormality,ct,claude-sonnet-5-5,Claude Sonnet 5.5 (High),Anthropic,30,0.7662,0.1576,0.1649,1.0,,
+ct_chest_rate,Chest CT Multi-Abnormality,ct,claude-opus-5-5,Claude Opus 5.5 (High),Anthropic,30,0.7586,0.1625,0.1605,1.0,,
+ct_chest_rate,Chest CT Multi-Abnormality,ct,google/medgemma-2-26B-A4B-it,MedGemma 2 26B MoE (Thinking),Google Health AI,30,0.6195,0.3098,0.3096,1.0,,
+ct_abdomen_merlin,Abdominal CT Multi-Pathology,ct,gpt-6.3-astra,GPT-6.3 Astra (High),OpenAI,40,0.9005,0.1977,0.1807,1.0,,
+ct_abdomen_merlin,Abdominal CT Multi-Pathology,ct,claude-fable-5-2,Claude Fable 5.2 (High),Anthropic,40,0.8891,0.2286,0.1801,1.0,,
+ct_abdomen_merlin,Abdominal CT Multi-Pathology,ct,gpt-6.2-astra,GPT-6.2 Astra (High),OpenAI,40,0.8298,0.2005,0.1911,1.0,,
+ct_abdomen_merlin,Abdominal CT Multi-Pathology,ct,claude-opus-5-5,Claude Opus 5.5 (High),Anthropic,40,0.8249,0.2509,0.241,1.0,,
+ct_abdomen_merlin,Abdominal CT Multi-Pathology,ct,gpt-6.2-sol,GPT-6.2 Sol (High),OpenAI,40,0.8238,0.2016,0.1869,1.0,,
+ct_abdomen_merlin,Abdominal CT Multi-Pathology,ct,claude-sonnet-5-5,Claude Sonnet 5.5 (High),Anthropic,40,0.7962,0.293,0.2733,1.0,,
+ct_abdomen_merlin,Abdominal CT Multi-Pathology,ct,gemini-4-neon,Gemini 4 Neon (High),Google,40,0.7923,0.1705,0.1613,1.0,,
+ct_abdomen_merlin,Abdominal CT Multi-Pathology,ct,google/medgemma-2-26B-A4B-it,MedGemma 2 26B MoE (Thinking),Google Health AI,40,0.5696,0.3341,0.3454,1.0,,
+dictation_real_voice,Real radiologist voice,audio,gemini-4-neon,Gemini 4 Neon (Audio),Google,42,,,,,0.0882,13.54
+dictation_real_voice,Real radiologist voice,audio,universal-3-pro (medical-v1),AssemblyAI Universal-3 Pro Medical,AssemblyAI,42,,,,,0.0988,13.7
+dictation_real_voice,Real radiologist voice,audio,gemini-transcribe-1,Gemini Transcribe 1,Google,42,,,,,0.107,15.43
+dictation_real_voice,Real radiologist voice,audio,gpt-transcribe,OpenAI GPT Transcribe,OpenAI,42,,,,,0.1147,17.32
+dictation_real_voice,Real radiologist voice,audio,google/medasr,Google MedASR (105M),Google Health AI,42,,,,,0.1514,18.58
+dictation_real_voice,Real radiologist voice,audio,whisper-large-v3-turbo,Groq Whisper Large v3 Turbo,Groq,42,,,,,0.2217,22.05
+dictation_real_voice,Real radiologist voice,audio,nova-3-medical,Deepgram Nova-3 Medical,Deepgram,42,,,,,0.1386,22.52
+dictation_rad_v2,Synthetic multi-accent dictation,audio,gemini-4-neon,Gemini 4 Neon (Audio),Google,120,,,,,0.0042,0.61
+dictation_rad_v2,Synthetic multi-accent dictation,audio,gemini-transcribe-1,Gemini Transcribe 1,Google,120,,,,,0.0078,1.11
+dictation_rad_v2,Synthetic multi-accent dictation,audio,gpt-transcribe,OpenAI GPT Transcribe,OpenAI,120,,,,,0.013,1.38
+dictation_rad_v2,Synthetic multi-accent dictation,audio,universal-3-pro (medical-v1),AssemblyAI Universal-3 Pro Medical,AssemblyAI,120,,,,,0.018,2.36
+dictation_rad_v2,Synthetic multi-accent dictation,audio,google/medasr,Google MedASR (105M),Google Health AI,120,,,,,0.0606,6.58
+dictation_rad_v2,Synthetic multi-accent dictation,audio,nova-3-medical,Deepgram Nova-3 Medical,Deepgram,120,,,,,0.0391,6.82
+dictation_rad_v2,Synthetic multi-accent dictation,audio,whisper-large-v3-turbo,Groq Whisper Large v3 Turbo,Groq,120,,,,,0.059,7.62
