@@ -2,6 +2,7 @@
 
 **Canonical live benchmark:** [https://radaibench.org/](https://radaibench.org/)  
 **Open data & methodology page:** [https://radaibench.org/data/](https://radaibench.org/data/)  
+**Zenodo Concept DOI (all versions):** [10.5281/zenodo.25686715](https://doi.org/10.5281/zenodo.25686715) · **v2026.12.29 DOI:** [10.5281/zenodo.25686716](https://doi.org/10.5281/zenodo.25686716)  
 **Curator:** Dr Mark Bekhit, MBChB, FRANZCR (Independent Musculoskeletal Radiologist, Brisbane, Australia)  
 **Licence (aggregate results & methodology):** [CC-BY-4.0](LICENSE) *(upstream source datasets retain their own independent licences; see [DATA_LICENCES.md](DATA_LICENCES.md))*
 

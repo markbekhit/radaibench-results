@@ -5,6 +5,11 @@ version: "2026.12.29"
 date-released: 2026-12-30
 url: "https://radaibench.org/"
 repository-code: "https://github.com/markbekhit/radaibench-results"
+doi: 10.5281/zenodo.25686716
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25686715
+    description: "Concept DOI (always resolves to latest RadAIBench release)"
 license: CC-BY-4.0
 authors:
   - family-names: "Bekhit"
