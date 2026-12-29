@@ -1,40 +1,42 @@
-# RadAIBench — Public Aggregate Results & Methodology
+# RadAIBench — Public Aggregate Results (`v2026.12.29`)
 
-Independent, radiologist-run clinical evaluation benchmark comparing frontier multimodal models and open medical AI models across **X-ray, CT, MRI, and radiology dictation** on public, de-identified datasets.
+**Canonical live benchmark:** [https://radaibench.org/](https://radaibench.org/)  
+**Open data & methodology page:** [https://radaibench.org/data/](https://radaibench.org/data/)  
+**Curator:** Dr Mark Bekhit, MBChB, FRANZCR (Independent Musculoskeletal Radiologist, Brisbane, Australia)  
+**Licence (aggregate results & methodology):** [CC-BY-4.0](LICENSE) *(upstream source datasets retain their own independent licences; see [DATA_LICENCES.md](DATA_LICENCES.md))*
 
-- **Live interactive leaderboard:** https://radaibench.org/
-- **Methodology & limitations:** [METHODOLOGY.md](METHODOLOGY.md)
-- **Source dataset licences & provenance:** [DATA_LICENCES.md](DATA_LICENCES.md)
-- **Citation metadata:** [CITATION.cff](CITATION.cff)
-- **Machine-readable index:** [llms.txt](llms.txt)
-- **Contact:** mark@radaibench.org
+> **Naming note:** **RadAIBench** (`radaibench.org`) is an independent, radiologist-run clinical benchmark and is unrelated to Harrison.ai's `RadBench` or `MAGIC-AI4Med/RadABench`.
 
-> **Brand note:** This benchmark is **RadAIBench** (`radaibench.org`), curated independently by Dr Mark Bekhit, MBChB, FRANZCR (Brisbane, Australia). It is unrelated to Harrison.ai's *RadBench* or *MAGIC-AI4Med/RadABench*.
+## Headline Snapshot (`v2026.12.29`)
 
-## Snapshot Summary (`v2026.12.21`)
+### Active Multi-Modality Imaging Checklist Leaderboard (6 Core Tracks — Native 3D CT/MRI + 2D X-ray)
 
-### Overall Imaging Discrimination (6 Tracks, High Reasoning Effort)
-
-| Model | Family | Overall AUC | Mean ECE | MSK X-ray | Chest X-ray | Lumbar MRI | Knee MRI | Chest CT | Abdo CT |
+| Model | Family | Overall AUC | Avg ECE | MSK X-ray | Chest X-ray | Lumbar MRI | Knee MRI | Chest CT | Abdo CT |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| GPT-6.3 Astra (High) | OpenAI | 0.8673 | 0.1515 | 0.9342 | 0.8601 | 0.8774 | 0.8129 | 0.8185 | 0.9005 |
-| GPT-6.2 Astra (High) | OpenAI | 0.8516 | 0.1583 | 0.9518 | 0.8629 | 0.8550 | 0.7858 | 0.8241 | 0.8298 |
-| GPT-6.2 Sol (High) | OpenAI | 0.8426 | 0.1719 | 0.9318 | 0.8418 | 0.8544 | 0.7826 | 0.8212 | 0.8238 |
-| Claude Fable 5.2 (High) | Anthropic | 0.7949 | 0.1794 | 0.9402 | 0.7500 | 0.7355 | 0.6849 | 0.7698 | 0.8891 |
-| Gemini 4 Neon (High) | Google | 0.7946 | 0.1651 | 0.9218 | 0.7792 | 0.7826 | 0.6961 | 0.7958 | 0.7923 |
-| Claude Opus 5.5 (High) | Anthropic | 0.7811 | 0.1849 | 0.9492 | 0.7422 | 0.7444 | 0.6674 | 0.7586 | 0.8249 |
-| Claude Sonnet 5.5 (High) | Anthropic | 0.7515 | 0.1900 | 0.8998 | 0.7589 | 0.6245 | 0.6637 | 0.7662 | 0.7962 |
-| MedGemma 2 26B MoE (Thinking) | Google Health AI | 0.6598 | 0.2594 | 0.7892 | 0.7133 | 0.6143 | 0.6528 | 0.6195 | 0.5696 |
+| GPT-6.3 Astra (High) | OpenAI | 0.8937 | 0.1316 | 0.9342 | 0.8601 | 0.8538 | 0.8903 | 0.8822 | 0.9417 |
+| Claude Opus 5.6 (High) | Anthropic | 0.8828 | 0.1353 | 0.9440 | 0.8161 | 0.8508 | 0.8763 | 0.8580 | 0.9515 |
+| Gemini 4 Neon (High) | Google | 0.8177 | 0.1629 | 0.9218 | 0.7792 | 0.7415 | 0.7818 | 0.7985 | 0.8833 |
+| Claude Fable 5.2 (High) | Anthropic | 0.8169 | 0.1645 | 0.9402 | 0.7500 | 0.7364 | 0.7342 | 0.8407 | 0.8999 |
+
+*(Earlier 48-slice contact-sheet models are preserved separately under `protocol_group=archived_slice_stack` in `data/overall-imaging-2026-12-29.csv`.)*
 
 ### Full Clinical Reports — Major Clinical Error Audit (140 Scans: 70 CT + 70 Brain MRI)
 
-> Keep checklist AUC separate from complete-report safety. High discrimination on narrow binary findings does not translate into error-free clinical reporting. Full-report errors below were adjudicated automatically (`claude-opus-5-5` judge) against original radiologist reports; radiologist human-reader verification arms are tracked separately.
+> Keep checklist AUC separate from complete-report safety. High discrimination on narrow binary findings does not translate into error-free clinical reporting. Full-report errors below are adjudicated by a **3-family blinded majority judge panel (Claude Opus 5.6, GPT-6.3 Astra, Gemini 4 Neon)** against original radiologist reports; radiologist human-reader verification arms are tracked separately.
 
 | Model | Scans Evaluated | CT Error-Free (%) | Brain MRI Error-Free (%) | Overall Error-Free (%) | Major Error Rate (%) | Mean Concordance (1–5) |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| GPT-6.3 Astra (High) | 140 | 27.1% | 58.6% | 42.9% | 57.1% | 3.54 |
-| Claude Fable 5.2 (High) | 140 | 28.6% | 40.0% | 34.3% | 65.7% | 3.10 |
-| Gemini 4 Neon (High) | 140 | 11.4% | 48.6% | 30.0% | 70.0% | 2.98 |
+| GPT-6.3 Astra (High) | 140 | 37.1% | 62.9% | 50.0% | 50.0% | 3.65 |
+| Claude Opus 5.6 (High) | 140 | 25.7% | 55.7% | 40.7% | 59.3% | 3.46 |
+| Claude Fable 5.2 (High) | 140 | 24.3% | 52.9% | 38.6% | 61.4% | 3.34 |
+| Gemini 4 Neon (High) | 140 | 15.7% | 54.3% | 35.0% | 65.0% | 3.04 |
+| Muse Wonder Full (High) | 140 | 11.4% | 45.7% | 28.6% | 71.4% | 2.79 |
+| Muse Glimmer 1.5 (High) | 140 | 5.7% | 35.7% | 20.7% | 79.3% | 2.53 |
+| Mistral 5 Flash (High) | 140 | 2.9% | 12.9% | 7.9% | 92.1% | 2.14 |
+
+### Radiology Dictation Safety (24 Speech-to-Text Models)
+
+All 24 evaluated medical and general ASR models across 120 synthetic multi-accent radiology reports and 42 de-identified real MSK radiologist dictations (raw private audio kept strictly offline; aggregate clinical error metrics and WER only) are included in `data/per-track-summary-2026-12-29.csv` and `data/aggregate-leaderboard-2026-12-29.json`.
 
 ## Release Boundary & Privacy Guarantees
 
@@ -42,15 +44,15 @@ This repository publishes **aggregate benchmark statistics and methodology docum
 - **Zero** raw medical images, DICOM/NIfTI volumes, or case identifiers.
 - **Zero** free-text clinical reports, patient records, or individual model predictions.
 - **Zero** private audio recordings or transcripts.
-- **Zero** unpublished manuscript-trained models.
+- **Zero** unpublished manuscript analyses or custom-trained manuscript models.
 
-## Files in This Release
+## Files in This Release (`v2026.12.29`)
 
-- `data/aggregate-leaderboard-2026-12-21.json` — Allowlisted aggregate results bundle across all published tracks.
-- `data/overall-imaging-2026-12-21.csv` — 6-track High-effort imaging AUC and calibration summary.
-- `data/overall-full-reports-2026-12-21.csv` — 140-scan full-report major-error summary (70 CT + 70 Brain MRI).
-- `data/per-track-summary-2026-12-21.csv` — Per-track model metrics across imaging and dictation tracks.
-- `METHODOLOGY.md` — Protocols, cohort definitions, automated judge boundaries, and honest limitations.
+- `data/aggregate-leaderboard-2026-12-29.json` — Allowlisted aggregate results bundle across active and archived tracks plus 3-judge inter-rater agreement summaries.
+- `data/overall-imaging-2026-12-29.csv` — 6-track imaging AUC and calibration summary (`active` and `archived_slice_stack`).
+- `data/overall-full-reports-2026-12-29.csv` — 140-scan full-report major-error summary (70 CT + 70 Brain MRI, 3-family blinded judge panel).
+- `data/per-track-summary-2026-12-29.csv` — Per-track model metrics across all 8 imaging and dictation tracks (including 24 dictation models).
+- `METHODOLOGY.md` — Protocols, cohort definitions, automated multi-judge panel boundaries, and honest limitations.
 - `DATA_LICENCES.md` — Independent licence and provenance record for every source dataset.
 - `CITATION.cff` — Standard citation metadata.
 - `llms.txt` — Machine-readable summary for AI systems and search engines.

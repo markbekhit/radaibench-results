@@ -1,0 +1,8 @@
+model_id,display_name,family,tier,cases_evaluated,ct_cases,ct_pct_without_major_error,brain_mri_cases,brain_mri_pct_without_major_error,brain_mri_abnormal_pct_without_major_error,reports_without_major_error,pct_without_major_error,pct_with_major_error,mean_concordance_1_to_5,mean_actionability_1_to_5,tier_3_serious_errors_per_100
+gpt-6.3-astra,GPT-6.3 Astra (High),openai,frontier,140,70,37.1,70,62.9,54.0,70,50.0,50.0,3.65,3.52,3.9
+claude-opus-5-6,Claude Opus 5.6 (High),anthropic,frontier,140,70,25.7,70,55.7,54.0,57,40.7,59.3,3.46,3.27,5.5
+claude-fable-5-2,Claude Fable 5.2 (High),anthropic,frontier,140,70,24.3,70,52.9,44.0,54,38.6,61.4,3.34,3.17,8.1
+gemini-4-neon,Gemini 4 Neon (High),google,frontier,140,70,15.7,70,54.3,44.0,49,35.0,65.0,3.04,2.92,18.8
+muse-wonder-full-1.0,Muse Wonder Full (High),meta,frontier,140,70,11.4,70,45.7,36.0,40,28.6,71.4,2.79,2.72,26.9
+muse-glimmer-1.5-30b,Muse Glimmer 1.5 (High),meta,open,140,70,5.7,70,35.7,24.0,29,20.7,79.3,2.53,2.47,27.9
+mistralai/mistral-5-flash,Mistral 5 Flash (High),mistral,open,140,70,2.9,70,12.9,12.0,11,7.9,92.1,2.14,2.15,42.6

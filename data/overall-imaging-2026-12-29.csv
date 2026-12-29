@@ -1,0 +1,14 @@
+protocol_group,model_name,display_name,family,category,overall_auc,avg_ece,tracks_completed,xray_msk_fracture,xray_chest_multi,mri_lumbar_spider,mri_knee_skm_tea,ct_chest_rate,ct_abdomen_merlin
+active,gpt-6.3-astra,GPT-6.3 Astra (High),OpenAI,frontier_cloud,0.8937,0.1316,6,0.9342,0.8601,0.8538,0.8903,0.8822,0.9417
+active,claude-opus-5-6,Claude Opus 5.6 (High),Anthropic,frontier_cloud,0.8828,0.1353,6,0.944,0.8161,0.8508,0.8763,0.858,0.9515
+active,gemini-4-neon,Gemini 4 Neon (High),Google,frontier_cloud,0.8177,0.1629,6,0.9218,0.7792,0.7415,0.7818,0.7985,0.8833
+active,claude-fable-5-2,Claude Fable 5.2 (High),Anthropic,frontier_cloud,0.8169,0.1645,6,0.9402,0.75,0.7364,0.7342,0.8407,0.8999
+archived_slice_stack,gpt-6.3-astra,GPT-6.3 Astra (High),OpenAI,frontier_cloud,0.8673,0.1515,6,0.9342,0.8601,0.8774,0.8129,0.8185,0.9005
+archived_slice_stack,gpt-6.2-astra,GPT-6.2 Astra (High),OpenAI,frontier_cloud,0.8516,0.1583,6,0.9518,0.8629,0.855,0.7858,0.8241,0.8298
+archived_slice_stack,gpt-6.2-sol,GPT-6.2 Sol (High),OpenAI,frontier_cloud,0.8426,0.1719,6,0.9318,0.8418,0.8544,0.7826,0.8212,0.8238
+archived_slice_stack,claude-fable-5-2,Claude Fable 5.2 (High),Anthropic,frontier_cloud,0.7949,0.1794,6,0.9402,0.75,0.7355,0.6849,0.7698,0.8891
+archived_slice_stack,gemini-4-neon,Gemini 4 Neon (High),Google,frontier_cloud,0.7946,0.1651,6,0.9218,0.7792,0.7826,0.6961,0.7958,0.7923
+archived_slice_stack,claude-opus-5-5,Claude Opus 5.5 (High),Anthropic,frontier_cloud,0.7811,0.1849,6,0.9492,0.7422,0.7444,0.6674,0.7586,0.8249
+archived_slice_stack,claude-sonnet-5-5,Claude Sonnet 5.5 (High),Anthropic,frontier_cloud,0.7515,0.19,6,0.8998,0.7589,0.6245,0.6637,0.7662,0.7962
+archived_slice_stack,google/medgemma-2-26B-A4B-it,MedGemma 2 26B MoE (Thinking),Google Health AI,medical_open_weight,0.6598,0.2594,6,0.7892,0.7133,0.6143,0.6528,0.6195,0.5696
+archived_slice_stack,claude-opus-5-6,Claude Opus 5.6 (High),Anthropic,frontier_cloud,,,2,0.944,0.8161,,,,

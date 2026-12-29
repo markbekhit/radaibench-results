@@ -1,7 +1,7 @@
 {
-  "title": "RadAIBench: Independent Multi-Modality Radiology AI Benchmark (Public Aggregate Results & Technical Report)",
+  "title": "RadAIBench: Independent Multi-Modality Radiology AI Benchmark (Public Aggregate Dataset)",
   "upload_type": "dataset",
-  "description": "Public aggregate evaluation results, benchmark methodology, and technical report for RadAIBench (https://radaibench.org/), an independent multi-modality radiology AI benchmark led by a fellowship-trained musculoskeletal radiologist (FRANZCR). Covers seven 2D and 3D imaging tracks (musculoskeletal X-ray, chest X-ray, lumbar spine MRI, knee MRI, chest CT, abdominal CT, brain MRI) and two radiology speech-recognition tracks. Contains allowlisted aggregate summary tables and methodology documentation only under CC-BY-4.0; no source medical images, clinical reports, patient records, or private audio recordings are redistributed.",
+  "description": "Versioned public aggregate evaluation dataset and methodology documentation for RadAIBench (https://radaibench.org/), an independent multi-modality radiology AI benchmark curated by a fellowship-trained musculoskeletal radiologist (FRANZCR). Release v2026.12.29 covers six 2D and native-3D imaging checklist tracks (musculoskeletal X-ray, chest X-ray, lumbar spine MRI, knee MRI, chest CT, abdominal CT), 140-scan full clinical CT and brain MRI report error audits adjudicated by a 3-family blinded majority judge panel (Claude Opus 5.6, GPT-6.3 Astra, Gemini 4 Neon), native 3D volumetric ablations, longitudinal chest CT priors, and 24 radiology speech-recognition models. Contains allowlisted aggregate summary tables and concise methodology documentation only under CC-BY-4.0; no source medical images, clinical reports, patient records, case identifiers, or private audio recordings are redistributed.",
   "creators": [
     {
       "name": "Bekhit, Mark",
@@ -11,8 +11,8 @@
   ],
   "license": "CC-BY-4.0",
   "access_right": "open",
-  "version": "2026.12.21",
-  "publication_date": "2026-12-21",
+  "version": "2026.12.29",
+  "publication_date": "2026-12-30",
   "language": "eng",
   "keywords": [
     "radiology AI benchmark",
@@ -33,6 +33,12 @@
     {
       "identifier": "https://radaibench.org/data/",
       "relation": "isDocumentedBy",
+      "resource_type": "dataset",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/markbekhit/radaibench-results",
+      "relation": "isIdenticalTo",
       "resource_type": "dataset",
       "scheme": "url"
     },
